@@ -20,8 +20,7 @@ export default function Habilidades() {
           loading="lazy"
           decoding="async"
         />
-        <h2 id="skills-title">Stack</h2>
-        <p>Herramientas que convierten ideas en código</p>
+        <h2 id="skills-title">Stack de tecnoligía</h2>
       </div>
       <div className="red-habilidades">
         {gruposHabilidades.map(({ etiqueta, etiquetaAccesible, herramientas }) => (

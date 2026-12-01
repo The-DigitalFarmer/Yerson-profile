@@ -29,11 +29,11 @@ export default function Contacto() {
           <h2 className="titulo-seccion" id="contact-title">
             <TituloContactoTerminal />
             Hablemos de tu<br />{" "}
-            <span>próxima idea.</span>
+            <span>próxima idea</span>
           </h2>
           <p className="descripcion-contacto">
             ¿Tienes un proyecto en mente o un reto por resolver? Hablemos de
-            cómo puedo aportar desde el backend.
+            cómo puedo aportar desde el backend
           </p>
         </div>
         <nav className="canales-contacto" aria-label="Canales de contacto">
