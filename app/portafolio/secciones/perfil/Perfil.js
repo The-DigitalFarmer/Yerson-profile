@@ -24,9 +24,7 @@ export default function Perfil() {
           ))}
         </PaginasTerminal>
         <nav className="enlaces-enfoques" aria-label="Explorar el portafolio">
-          <a href={`#${idHabilidades}`}>Explora mi stack <span aria-hidden="true">↗</span></a>
-          <a href={`#${idProyectos}`}>Ver proyectos <span aria-hidden="true">↗</span></a>
-          <a href={`#${idContacto}`}>Conversemos <span aria-hidden="true">→</span></a>
+          <a href={`#${idHabilidades}`}>Ver certificasos <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </SeccionPortafolio>

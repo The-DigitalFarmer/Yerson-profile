@@ -27,10 +27,10 @@ export const enfoques = [
       "documentación",
       "proyectos"
     ],
-    descripcion: "Leo documentación, pruebo ideas y convierto lo aprendido en proyectos. Cuando algo falla, divido el problema, reviso mis supuestos y busco entender la causa. La curiosidad también es parte del stack."
+    descripcion: "Leo documentación, pruebo ideas y convierto lo aprendido en proyectos. Cuando algo falla, divido el problema y busco entender la causa. La curiosidad también es parte del stack."
   },
   {
-    titulo: "Mejorar en cada iteración",
+    titulo: "Mejorar en iteración",
     etiqueta: "CALIDAD DE CÓDIGO",
     etiquetas: [
       "refactoring",

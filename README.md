@@ -21,7 +21,6 @@ de vista. Para iniciar la versión de producción, ejecuta `npm run build` y
 después `npm start`.
 
 ## Estructura
-
 - `app/page.js` carga `app/portafolio/Portafolio.js`, que compone la cabecera, las secciones y el pie de página. `app/layout.js` carga los estilos globales e inicializa la vista guardada.
 - `app/portafolio/secciones/` reúne el componente, los datos propios y los estilos de cada sección, incluidos sus ajustes de Terminal.
 - `app/portafolio/navegacion/` define los identificadores de sección y coordina el fragmento de la URL y el cambio de vista. `app/portafolio/tema/` gestiona la preferencia de vista.
