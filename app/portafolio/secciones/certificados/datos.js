@@ -1,7 +1,7 @@
 export const certificados = [
   {
     id: "fundamentos-python",
-    nombre: "Fundamentos de Python",
+    nombre: "Python Fundamentals",
     institucion: "Platzi",
     anio: 2026,
     imagen: {
@@ -13,7 +13,7 @@ export const certificados = [
   },
   {
     id: "fundamentos-ingenieria-software",
-    nombre: "Fundamentos de Ingeniería de Software",
+    nombre: "Fundamentals of Software Engineering",
     institucion: "Platzi",
     anio: 2026,
     imagen: {

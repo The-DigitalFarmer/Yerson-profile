@@ -1,0 +1,13 @@
+@import "./tema.css";
+@import "./global.css";
+@import "./secciones.css";
+@import "./cabecera.css";
+@import "./navegacion.css";
+@import "./pie-de-pagina.css";
+@import "../../secciones/presentacion/presentacion.css";
+@import "./fondo-ascii.css";
+@import "../../secciones/perfil/habilidades.css";
+@import "../../secciones/perfil/perfil.css";
+@import "../../secciones/proyectos/proyectos.css";
+@import "../../secciones/certificados/certificados.css";
+@import "../../secciones/contacto/contacto.css";

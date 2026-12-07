@@ -5,89 +5,66 @@
   display: grid;
   align-items: center;
   min-height: calc(105svh - var(--alto-cabecera) - var(--espacio-siguiente-seccion));
-  border-bottom: 1px solid var(--borde);
   scroll-margin-top: var(--margen-ancla);
+  border-bottom: 1px solid var(--borde);
 }
 
 .distribucion-presentacion {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: clamp(24px, 3vw, 48px);
-  padding-block: 32px;
+  display: flex;
+  flex-direction: column-reverse;
 }
 
 .texto-presentacion {
   --tamano-titulo-hero: clamp(42px, 5.6vw, 80px);
   position: relative;
   z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .presentacion h1 {
   margin: 0 0 24px;
-  color: var(--naranja-intenso);
-  font-family: var(--fuente-encabezados);
-  font-weight: 400;
-  font-size: var(--tamano-titulo-hero);
+  color: #fff;
+  font-family: var(--fuente-titulos);
+  letter-spacing: -.04em;
+  font-weight: 600;
+  font-size: clamp(2.6rem, 6.6vw, 4.75rem);
   font-kerning: none;
-  line-height: .97;
-  text-transform: uppercase;
-}
-
-.presentacion h1 span {
-  text-shadow:
-    .03em .035em color-mix(in srgb, var(--tinta-sombra-titulo, currentColor) 35%, var(--fondo-pagina)),
-    .065em .075em color-mix(in srgb, var(--tinta-sombra-titulo, currentColor) 48%, var(--fondo-pagina));
+  line-height: 1.02;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .rol-presentacion {
   --tinta-sombra-titulo: #57534e;
   display: inline-block;
-  color: #fff;
-  /* Iguala el ancho visible de BACKEND y DEVELOPER en MEK Sans. */
-  transform: scaleX(1.278);
-  transform-origin: left center;
 }
 
-.subtitulo-presentacion {
-  display: inline-flex;
-  align-items: center;
-  font-family: var(--fuente-mono);
-  font-weight: 500;
-  font-size: .8125rem;
+.rol-backend {
+  font-family: Georgia, serif;
+  color: #00bda4;
   letter-spacing: -.02em;
-  margin: 0 0 16px;
+  font-weight: 400;
+  font-style: italic;
 }
 
-.subtitulo-presentacion span {
-  color: var(--naranja-intenso);
+.deririgir-presentacion {
+  display: flex;
+  gap: 18px;
 }
 
 .descripcion-presentacion {
   color: var(--texto-cuerpo);
   font-size: 1.0625rem;
   margin: 0 0 24px;
-  text-wrap: balance;
 }
 
 .zona-perfil {
   position: relative;
   isolation: isolate;
-  height: clamp(340px, 48svh, 490px);
-}
-
-.marco-perfil {
-  position: absolute;
-  inset: 23px 19px 17px 40px;
-  border: 1px solid var(--borde);
-}
-
-.esquina-marco {
-  width: 14px;
-  height: 14px;
-  position: absolute;
-  border-color: var(--borde-naranja);
-  border-style: solid;
+  height: 380px;
 }
 
 .superior-izquierda {
@@ -114,43 +91,15 @@
   border-width: 0 3px 3px 0;
 }
 
-.orbita-perfil {
-  position: absolute;
-  width: 250px;
-  height: 250px;
-  left: 50%;
-  top: 48%;
-  transform: translate(-50%,-50%);
-  border: 1px solid var(--borde-naranja);
-  clip-path: polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%);
-  background: repeating-linear-gradient(0deg, transparent 0 31px, var(--color-cuadricula) 31px 32px),
-    repeating-linear-gradient(90deg, transparent 0 31px, var(--color-cuadricula) 31px 32px);
-}
-
 .retrato {
   position: absolute;
   height: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 15px 8px var(--sombra-retrato));
-  animation: flotar 6s ease-in-out infinite;
   z-index: 1;
   left: 50%;
   translate: -50% 0;
   width: min(100%, 48svh, 490px);
   top: 5px;
-}
-
-@keyframes flotar {
-  50% {
-    transform: translateY(-7px);
-  }
-}
-
-.nombre-perfil {
-  margin: 0 0 14px;
-  color: var(--texto);
-  font: 500 .9375rem/1.5 var(--fuente-mono);
-  letter-spacing: .04em;
 }
 
 @media (max-width: 1050px) {
@@ -166,13 +115,17 @@
   flex-wrap: wrap;
 }
 
-.explorar-habilidades {
+.explorar-enlaces {
   display: inline-flex;
   align-items: center;
   gap: 12px;
   color: var(--texto-tenue);
   font: 12px/1.5 var(--fuente-mono);
   margin-top: 26px;
+}
+.explorar-habilidades {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .explorar-habilidades > span:first-child {
@@ -182,15 +135,6 @@
 
 .explorar-habilidades:hover {
   color: var(--texto);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.linea-explorar {
-  display: block;
-  width: 40px;
-  height: 1px;
-  background: var(--borde-intenso);
 }
 
 @media (min-width: 761px) and (max-height: 760px) {
@@ -217,8 +161,7 @@
   }
 
   .distribucion-presentacion {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    flex-direction: column;
     padding-block: 44px 28px;
   }
 

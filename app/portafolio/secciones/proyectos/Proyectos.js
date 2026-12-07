@@ -1,12 +1,12 @@
 import Imagen from "next/image";
-import { perfilGitHub } from "../../contenido/canales";
+import { perfilGitHub } from "../../global/contenido/canales";
 import { proyectos } from "./datos";
-import PaginasTerminal from "../../terminal/componentes/PaginasTerminal";
-import EnlaceExterno from "../../componentes/EnlaceExterno";
-import SeccionPortafolio from "../../componentes/SeccionPortafolio";
-import { idProyectos } from "../../navegacion/secciones";
+import { textosProyectos } from "./textos";
+import EnlaceExterno from "../../global/componentes/EnlaceExterno";
+import SeccionPortafolio from "../../global/componentes/SeccionPortafolio";
+import { idProyectos } from "../../global/navegacion/secciones";
 
-// Hasta 800 px la cuadrícula usa una columna. En pantallas más amplias usa tres.
+// Hasta 800 px la cuadrícula pasa a dos columnas. En pantallas más amplias usa tres.
 const tamanosImagen = [
   "(max-width: 400px) calc(100vw - 64px)",
   "(max-width: 800px) 84vw",
@@ -14,68 +14,63 @@ const tamanosImagen = [
   "314px",
 ].join(", ");
 
-function TarjetaProyecto({ proyecto }) {
-  const { id, nombre, tipo, descripcion, imagen, enlaceRepositorio, enlaceSitioWeb } = proyecto;
-  const enlaces = [
-    { etiqueta: "Repositorio", url: enlaceRepositorio },
-    { etiqueta: "Ver web", url: enlaceSitioWeb },
-  ].filter(({ url }) => url);
+function TarjetaProyecto({ proyecto, textos }) {
+  const { id, imagen, enlaceRepositorio, enlaceSitioWeb } = proyecto;
+  const enlace = enlaceSitioWeb ?? enlaceRepositorio;
 
   return (
-    <article className="tarjeta-proyecto" aria-labelledby={id}>
+    <a
+      className="tarjeta-proyecto"
+      href={enlace}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-labelledby={id}
+    >
       <div className="imagen-proyecto">
         <Imagen
           src={imagen.ruta}
           width={imagen.ancho}
           height={imagen.alto}
-          alt={imagen.textoAlternativo}
+          alt={textos.alt}
           sizes={tamanosImagen}
         />
       </div>
       <div className="texto-proyecto">
-        <p className="tipo-proyecto">{tipo}</p>
-        <h3 id={id}>{nombre}</h3>
-        <p className="texto-cuerpo">{descripcion}</p>
-        {enlaces.length > 0 && (
-          <div className="acciones-proyecto">
-            {enlaces.map(({ etiqueta, url }) => (
-              <EnlaceExterno
-                className="enlace-proyecto"
-                href={url}
-                aria-label={`${etiqueta} de ${nombre}`}
-                key={etiqueta}
-              >
-                {etiqueta} <span aria-hidden="true">↗</span>
-              </EnlaceExterno>
-            ))}
-          </div>
-        )}
+        <p className="tipo-proyecto">{textos.tipo}</p>
+        <h3 id={id}>{textos.nombre}</h3>
+        <p className="texto-cuerpo">{textos.descripcion}</p>
       </div>
-    </article>
+    </a>
   );
 }
 
-export default function Proyectos() {
+export default function Proyectos({ idioma }) {
+  const textos = textosProyectos[idioma];
+
   return (
     <SeccionPortafolio
       className="seccion-contenido seccion-proyectos"
       id={idProyectos}
       tituloId="projects-title"
-      etiqueta="PROJECTS"
+      etiqueta={textos.etiqueta}
     >
       <div className="cabecera-seccion">
-        <h2 className="titulo-contenido" id="projects-title">Proyectos destacados</h2>
+        <h2 className="titulo-contenido" id="projects-title">{textos.titulo}</h2>
         <EnlaceExterno
           className="todos-los-proyectos"
           href={`${perfilGitHub}?tab=repositories`}
         >
-          Ver todos <span aria-hidden="true">→</span>
+          {textos.verTodos} <span aria-hidden="true">→</span>
         </EnlaceExterno>
       </div>
       <div className="cuadricula-proyectos">
-        <PaginasTerminal etiqueta="Páginas de Proyectos">
-          {proyectos.map((proyecto) => <TarjetaProyecto proyecto={proyecto} key={proyecto.id} />)}
-        </PaginasTerminal>
+        {proyectos.map((proyecto) => (
+          <TarjetaProyecto
+            proyecto={proyecto}
+            textos={textos.proyectos[proyecto.id]}
+            key={proyecto.id}
+          />
+        ))}
       </div>
     </SeccionPortafolio>
   );

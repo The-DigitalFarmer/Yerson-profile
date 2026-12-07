@@ -1,51 +1,32 @@
-import { perfilGitHub } from "../../contenido/canales";
+import { perfilGitHub } from "../../global/contenido/canales";
 import { rutaRetrato } from "./datos";
-import ArteInicioTerminal from "./ArteInicioTerminal";
-import FondoAscii from "../../normal/componentes/FondoAscii";
-import LogoSocial from "../../componentes/LogoSocial";
-import EnlaceExterno from "../../componentes/EnlaceExterno";
-import { idInicio, idHabilidades, idProyectos } from "../../navegacion/secciones";
+import { textosPresentacion } from "./textos";
+import FondoAscii from "../../global/componentes/FondoAscii";
+import EnlaceExterno from "../../global/componentes/EnlaceExterno";
+import { idInicio, idPerfil, idProyectos } from "../../global/navegacion/secciones";
 
-const nombre = "Yerson Cabrera Landa";
-const descripcion = "Especializado en diseñar e implementar la arquitectura lógica, APIs y bases de datos que dan vida al software. Pasión por la automatización e Inteligencia Artificial";
-
-export default function Presentacion() {
-  const descripcionRetrato = "Gilfoyle con gafas, cabello largo y camisa a cuadros.";
+export default function Presentacion({ idioma }) {
+  const textos = textosPresentacion[idioma];
 
   return (
     <section id={idInicio} className="presentacion" aria-labelledby="hero-title">
       <div className="distribucion-presentacion">
         <FondoAscii />
-        <ArteInicioTerminal />
         <div className="texto-presentacion">
-          <p className="nombre-perfil">{nombre}</p>
           <h1 id="hero-title">
-            <span className="rol-presentacion">Backend</span>
-            <br />{" "}
-            <span>Developer</span>
+            <span><span className="rol-presentacion">{textos.titulo[0]}</span><span className="rol-backend">{textos.titulo[1]}</span></span><span>{textos.titulo[2]}</span>
           </h1>
-          <p className="subtitulo-presentacion">
-            <span>Autodidacta</span>
-          </p>
-          <p className="descripcion-presentacion">{descripcion}</p>
+          <p className="descripcion-presentacion">{textos.descripcion}</p>
           <div className="acciones-presentacion">
             <a className="boton boton-principal" href={`#${idProyectos}`}>
-              <span className="icono-reproducir" aria-hidden="true" /> Ver proyectos
-              <span className="flecha-boton" aria-hidden="true">
-                ↗
-              </span>
-              <code className="ficha-terminal ficha-terminal-navegacion ficha-terminal-contenido">cd {idProyectos}</code>
+              <span className="icono-reproducir" aria-hidden="true" /> {textos.explorarProyectos}
             </a>
-            <EnlaceExterno className="boton boton-secundario" href={perfilGitHub}>
-              <LogoSocial nombre="github" /> GitHub
-              <span aria-hidden="true">↗</span>
-            </EnlaceExterno>
+            <EnlaceExterno className="boton boton-secundario" href={perfilGitHub}>{textos.queRol}</EnlaceExterno>
           </div>
-          <a className="explorar-habilidades" href={`#${idHabilidades}`}>
-            <span aria-hidden="true">↓</span> Descubre mi stack
-            <span className="linea-explorar" aria-hidden="true"></span>
-            <code className="ficha-terminal ficha-terminal-navegacion ficha-terminal-contenido">cd {idHabilidades}</code>
-          </a>
+          <div className="deririgir-presentacion">
+            <a className="explorar-enlaces">{textos.marca}</a>
+            <a className="explorar-enlaces explorar-habilidades" href={`#${idPerfil}`}>{textos.descubrirStack}</a>
+          </div>
         </div>
         <div className="zona-perfil">
           <div className="marco-perfil" aria-hidden="true">
@@ -60,7 +41,7 @@ export default function Presentacion() {
             src={rutaRetrato}
             width="600"
             height="820"
-            alt={descripcionRetrato}
+            alt={textos.retrato}
             loading="lazy"
             fetchPriority="high"
           />

@@ -1,19 +1,28 @@
-import "./portafolio/estilos/portafolio.css";
-import { prepararTema } from "./portafolio/tema/tema-portafolio";
+import "./portafolio/global/estilos/portafolio.css";
+import { rutaRetrato } from "./portafolio/secciones/presentacion/datos";
+import { obtenerIdioma } from "./portafolio/global/idioma/idioma-servidor";
+import { textosSitio } from "./portafolio/global/idioma/textos-sitio";
 
-export const metadata = {
-  title: "Yerson - Profile",
-  description: "Portafolio de Yerson: Python, APIs y herramientas para construir nuevas ideas.",
-  icons: "/assets/svg/avatar.svg",
-};
+export async function generateMetadata() {
+  const idioma = await obtenerIdioma();
+  const textos = textosSitio[idioma];
+
+  return {
+    title: textos.titulo,
+    description: textos.descripcion,
+    icons: "/assets/svg/avatar.svg",
+  };
+}
 
 export const viewport = { themeColor: "#171717", colorScheme: "dark" };
 
-export default function DisposicionPortafolio({ children: contenido }) {
+export default async function DisposicionPortafolio({ children: contenido }) {
+  const idioma = await obtenerIdioma();
+
   return (
-    <html lang="es" suppressHydrationWarning>
+    <html lang={idioma}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: prepararTema }} />
+        <link rel="preload" as="image" href={rutaRetrato} fetchPriority="high" />
       </head>
       <body>{contenido}</body>
     </html>

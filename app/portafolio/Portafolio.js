@@ -1,34 +1,32 @@
-import Cabecera from "./componentes/Cabecera";
-import PieDePagina from "./componentes/PieDePagina";
-import { idInicio } from "./navegacion/secciones";
+import Cabecera from "./global/componentes/Cabecera";
+import PieDePagina from "./global/componentes/PieDePagina";
+import { textosComunes } from "./global/componentes/textos";
+import { idInicio } from "./global/navegacion/secciones";
+import { obtenerIdioma } from "./global/idioma/idioma-servidor";
 import Presentacion from "./secciones/presentacion/Presentacion";
-import Habilidades from "./secciones/habilidades/Habilidades";
 import Perfil from "./secciones/perfil/Perfil";
 import Proyectos from "./secciones/proyectos/Proyectos";
 import Certificados from "./secciones/certificados/Certificados";
 import Contacto from "./secciones/contacto/Contacto";
-import ArteAscii from "./terminal/componentes/ArteAscii";
-import ConsolaPortafolio from "./terminal/componentes/ConsolaPortafolio";
 
-export default function Portafolio() {
+export default async function Portafolio() {
+  const idioma = await obtenerIdioma();
+
   return (
     <>
-      <a className="enlace-saltar" href={`#${idInicio}`}>Ir al contenido</a>
-      <Cabecera marcaAscii={<ArteAscii ruta="marca" />} />
-      <main className="consola-portafolio">
-        <ConsolaPortafolio>
-          <Presentacion />
-          <div className="marco-contenido">
-            <Habilidades />
-            <Perfil />
-            <Proyectos />
-            <Certificados />
-            <Contacto />
-          </div>
-        </ConsolaPortafolio>
+      <a className="enlace-saltar" href={`#${idInicio}`}>{textosComunes[idioma].saltarContenido}</a>
+      <Cabecera idioma={idioma} />
+      <main>
+        <Presentacion idioma={idioma} />
+        <div className="marco-contenido">
+          <Perfil idioma={idioma} />
+          <Proyectos idioma={idioma} />
+          <Certificados idioma={idioma} />
+          <Contacto idioma={idioma} />
+        </div>
       </main>
-      <div className="marco-contenido marco-pie-portafolio">
-        <PieDePagina />
+      <div className="marco-contenido">
+        <PieDePagina idioma={idioma} />
       </div>
     </>
   );

@@ -1,0 +1,53 @@
+.fila-stack {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  width: 100%;
+  margin-top: clamp(24px, 3vw, 36px);
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--borde-intenso);
+  background: var(--fondo-tarjeta);
+}
+
+.cuadro-stack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 5 / 4;
+  min-width: 0;
+  padding: 10px;
+  border-right: 1px solid var(--borde);
+}
+
+.cuadro-stack:last-child {
+  border-right: 0;
+}
+
+.logo-herramienta {
+  width: auto;
+  height: clamp(24px, 3vw, 40px);
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .fila-stack {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cuadro-stack {
+    border-bottom: 1px solid var(--borde);
+  }
+
+  .cuadro-stack:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .cuadro-stack:nth-last-child(-n + 3) {
+    border-bottom: 0;
+  }
+}
+
