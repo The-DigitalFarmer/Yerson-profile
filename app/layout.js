@@ -10,7 +10,15 @@ export async function generateMetadata() {
   return {
     title: textos.titulo,
     description: textos.descripcion,
-    icons: "/assets/svg/avatar.svg",
+    icons: {
+      icon: [
+        {
+          url: "/assets/svg/tejonBlack.png",
+          sizes: "1254x1254",
+          type: "image/png",
+        },
+      ],
+    },
   };
 }
 

@@ -53,15 +53,10 @@
   --texto-tenue: oklch(71.6% 0 0);
   --borde: #2d2d2d;
   --borde-intenso: #332e2a;
-  --borde-hover: #57504a;
-  --superficie-hover: #262626;
 
   --naranja: #f74c00;
   --naranja-intenso: #ff6a1f;
-  --naranja-suave: #f74c001f;
-  --borde-naranja: #f74c0059;
   --texto-sobre-naranja: #fff;
-  --resplandor-naranja: #f74c001f;
   --fondo-seleccion: #f74c0059;
   --texto-seleccion: #fff;
 
@@ -79,13 +74,10 @@
   --texto-contacto: #ece6e0;
   --texto-secundario-contacto: #b0a69e;
   --borde-contacto: #332e2a;
-  --borde-contacto-hover: #57504a;
   --acento-contacto-hover: var(--gris-hover);
   --enlace-contacto: #ff8a4c;
   --texto-sobre-naranja-intenso: #0d0b0a;
 
-  --duracion-transicion: .15s;
   --sombra-boton-principal: 0 1px 14px #f74c004d;
-  --sombra-retrato: #000c;
   --color-cuadricula: #ece6e00d;
 }

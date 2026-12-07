@@ -34,7 +34,6 @@
   flex-shrink: 0;
   width: 32px;
   height: 32px;
-  transition: transform .25s cubic-bezier(.34, 1.56, .64, 1);
 }
 
 .marca:hover img {
@@ -91,7 +90,6 @@
   font: inherit;
   letter-spacing: inherit;
   cursor: pointer;
-  transition: color var(--duracion-transicion), background-color var(--duracion-transicion);
 }
 
 .selector-idioma button:hover {

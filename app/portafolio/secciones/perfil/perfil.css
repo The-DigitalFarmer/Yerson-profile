@@ -83,7 +83,6 @@
   font-family: var(--fuente-mono);
   min-height: 42px;
   align-self: flex-start;
-  align-items: center;
   margin-top: auto;
   gap: 10px;
   padding: 0 22px;
@@ -91,7 +90,6 @@
   font-weight: 600;
   border: 1px solid var(--borde);
   color: #0b0c0e;
-  transition: color var(--duracion-transicion), background-color var(--duracion-transicion);
 }
 
 .enlaces-enfoques a:hover {

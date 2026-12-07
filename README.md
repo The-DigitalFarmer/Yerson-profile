@@ -1,29 +1,17 @@
-# Yerson-profile
+Hey! I'm **[@renegadimer](https://yerson-profile.vercel.app/) (Yerson Cabrera)**. 👋
 
-Portafolio personal de **Yerson Cabrera Landa**, enfocado en desarrollo backend,
-APIs y automatización.
+I'm a software developer from Perú. 🇵🇪
 
-[GitHub](https://github.com/The-DigitalFarmer) ·
-[LinkedIn](https://www.linkedin.com/in/yerson-cabrera-88439b401/)
+I'm normally doing things around Python, APIs, AI, and friends.
 
-## Ejecutar en local
+You can find me on:
 
-Requiere Node.js 20.9 o posterior.
+* [X / Twitter as @renegade](https://x.com/renegadimer)
+* [GitHub as @The-DigitalFarmer (you are here)](https://github.com/The-DigitalFarmer)
+* [LinkedIn](https://linkedin.com/in/yerson-cabrera-88439b401)
+
 
 ```sh
 npm ci
 npm run dev
 ```
-
-Abre el [portafolio en localhost](http://localhost:3000/). Ejecuta `npm test`
-para comprobar la animación ASCII. Para iniciar la versión de producción,
-ejecuta `npm run build` y después `npm start`.
-
-## Estructura
-- `app/page.js` carga `app/portafolio/Portafolio.js`, que compone la cabecera, las secciones y el pie de página. `app/layout.js` carga los estilos globales.
-- `app/portafolio/secciones/` reúne el componente, los datos propios y los estilos de cada sección.
-- `app/portafolio/navegacion/` define los identificadores de sección.
-- `app/portafolio/normal/` contiene la navegación por desplazamiento, el menú móvil y la animación ASCII.
-- `app/portafolio/estilos/portafolio.css` fija el orden de carga de los estilos base.
-- `public/assets/` contiene los logos, las imágenes y las fuentes locales.
-- `tests/` contiene las pruebas del portafolio.

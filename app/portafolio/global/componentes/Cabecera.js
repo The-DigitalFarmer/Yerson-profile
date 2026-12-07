@@ -18,7 +18,7 @@ export default function Cabecera({ idioma }) {
     <header className="cabecera" ref={cabecera}>
       <div className="contenido-cabecera">
         <a className="marca" href={`#${idInicio}`} aria-label={textos.inicio} onClick={cerrarMenu}>
-          <img src="/assets/svg/avatar.svg" alt="" width={32} height={32} loading="lazy" />
+          <img src="/assets/svg/tejonBlack.png" alt="" width={32} height={32} loading="lazy" />
           <span>Renegade</span>
         </a>
         <div className="controles-cabecera">

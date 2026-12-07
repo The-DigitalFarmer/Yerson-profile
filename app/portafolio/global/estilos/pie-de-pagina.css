@@ -29,6 +29,9 @@
 
 .marca-pie img {
   flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
 }
 
 .marca-pie strong {
@@ -56,10 +59,6 @@
 
 .pie-de-pagina a:hover {
   color: var(--naranja-intenso);
-}
-
-.pie-de-pagina a {
-  transition: color var(--duracion-transicion);
 }
 
 .columna-pie a span {

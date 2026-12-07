@@ -53,7 +53,6 @@ export function crearCampoAscii() {
         fila,
         columna,
         caracter: elegirCaracter(caracteresCampo, indice + 1000),
-        destella: indice % 7 === 0,
       });
     }
   }

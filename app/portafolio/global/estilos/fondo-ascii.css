@@ -81,14 +81,3 @@
     opacity: .82;
   }
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .campo-ascii [data-destello] {
-    animation: destello-ascii 9s ease-in-out var(--desfase) infinite alternate;
-  }
-
-  @keyframes destello-ascii {
-    0%, 70% { opacity: .24; }
-    100% { opacity: 1; }
-  }
-}

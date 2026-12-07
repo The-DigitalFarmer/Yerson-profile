@@ -9,7 +9,7 @@ export default function Certificados({ idioma }) {
   const textos = textosCertificados[idioma];
 
   return (
-    <SeccionPortafolio id={idCertificados} tituloId="titulo-certificados">
+    <SeccionPortafolio className="seccion-contenido seccion-certificados" id={idCertificados} tituloId="titulo-certificados">
       <p className="etiqueta-seccion" id="titulo-certificados">{textos.etiqueta}</p>
       <ul className="cuadricula-certificados">
         {certificados.map(({ id, institucion, anio, enlace }) => {

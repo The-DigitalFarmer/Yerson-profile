@@ -11,8 +11,8 @@ export const textosPresentacion = {
   es: {
     titulo: ["Desarrollador", " Backend", " Autodidacta."],
     descripcion: "Diseño e implemento arquitectura lógica, APIs y bases de datos.",
-    explorarProyectos: "Explora mis proyectos",
-    queRol: "¿Cuál es mi rol?",
+    explorarProyectos: "Explorar proyectos",
+    queRol: "Cuál es mi rol?",
     marca: "renegadeCorp.26",
     descubrirStack: "Descubre mi stack",
     retrato: "Gilfoyle con gafas, cabello largo y camisa a cuadros.",

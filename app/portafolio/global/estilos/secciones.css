@@ -64,7 +64,6 @@
   min-width: 0;
   border: 1px solid var(--borde);
   background: var(--fondo-tarjeta);
-  transition: background-color var(--duracion-transicion), border-color var(--duracion-transicion);
 }
 
 .tarjeta-enfoque:hover,

@@ -15,7 +15,6 @@
   padding-block: 10px;
   color: var(--texto-cuerpo);
   font: 12px/1.6 var(--fuente-mono);
-  transition: color var(--duracion-transicion);
 }
 
 .todos-los-proyectos:hover {

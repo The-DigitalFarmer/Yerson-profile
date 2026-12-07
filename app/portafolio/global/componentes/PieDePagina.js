@@ -16,7 +16,7 @@ export default function PieDePagina({ idioma }) {
       <div className="cuadricula-pie">
         <div className="marca-pie">
           <a href={`#${idInicio}`} aria-label={textos.inicio}>
-            <img src="/assets/svg/avatar.svg" alt="" width={44} height={44} loading="lazy" />
+            <img src="/assets/svg/tejonBlack.png" alt="" width={44} height={44} loading="lazy" />
             <strong>Renegade</strong>
           </a>
           <p>{textos.descripcion}</p>
