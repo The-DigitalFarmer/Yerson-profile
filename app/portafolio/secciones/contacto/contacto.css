@@ -17,7 +17,6 @@
 
 .seccion-contacto .etiqueta-seccion {
   margin-bottom: 28px;
-  color: var(--enlace-contacto);
 }
 
 .seccion-contacto ::selection {

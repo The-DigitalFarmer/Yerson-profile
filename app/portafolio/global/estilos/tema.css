@@ -49,15 +49,15 @@
   --superficie: #1c1c1c;
   --fondo-tarjeta: #0b0c0e;
   --texto: #ece6e0;
-  --texto-cuerpo: oklch(71.6% 0 0);
+  --texto-cuerpo: #919291;
   --texto-tenue: oklch(71.6% 0 0);
   --borde: #2d2d2d;
   --borde-intenso: #332e2a;
 
-  --naranja: #f74c00;
-  --naranja-intenso: #ff6a1f;
+  --naranja: #f5664b;
+  --naranja-intenso: #f5664b;
   --texto-sobre-naranja: #fff;
-  --fondo-seleccion: #f74c0059;
+  --fondo-seleccion: #332e2a;
   --texto-seleccion: #fff;
 
   --fondo-boton-principal: #f5664b;

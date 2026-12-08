@@ -46,7 +46,6 @@
 
 .etiqueta-seccion {
   margin: 0 0 24px;
-  color: var(--naranja-intenso);
   font: 500 11px/1.6 var(--fuente-mono);
   letter-spacing: .08em;
 }
