@@ -1,6 +1,6 @@
 Hey! I'm **[@profileDev](https://yerson-profile.vercel.app/) (Yerson Cabrera)**. 👋
 
-I'm a software developer from Peru. 🇨🇵🇪
+I'm a software developer from Peru. 🇵🇪
 
 I'm normally doing things around Python, APIs, AI, and friends.
 
