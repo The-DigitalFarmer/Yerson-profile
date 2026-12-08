@@ -170,13 +170,15 @@ h3 {
 
 .boton-principal {
   padding-inline: 24px;
-  background: var(--fondo-boton-principal);
+  background: var(--fondo-boton-principal-hover);
   box-shadow: var(--sombra-boton-principal);
   color: var(--texto-boton-principal);
 }
 
 .boton-principal:hover {
-  background: var(--fondo-boton-principal-hover);
+  background: var(--fondo-pagina);
+  color: #fff;
+  border-color: #fff;
 }
 
 .icono-reproducir {
@@ -193,7 +195,7 @@ h3 {
 }
 
 .boton-secundario:hover {
-  background: var(--fondo-boton-secundario-hover);
+  background: var(--gris-hover-suave);
 }
 
 @media (max-width: 380px) {

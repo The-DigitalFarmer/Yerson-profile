@@ -26,7 +26,7 @@ export default function Contacto({ idioma }) {
           <h2 className="titulo-seccion" id="contact-title">{textos.titulo}</h2>
           <p className="descripcion-contacto">{textos.descripcion}</p>
         </div>
-        <nav className="canales-contacto" aria-label={textos.etiqueta}>
+        <div className="canales-contacto" aria-label={textos.etiqueta}>
           {canalesDestacados.map(({ id, nombre, enlace }) => {
             const canal = textos.canales[id];
             const href = id === "whatsapp"
@@ -42,14 +42,14 @@ export default function Contacto({ idioma }) {
               >
                 <span className="cabecera-canal">
                   <IconoDeContacto canal={id} />
-                  <span aria-hidden="true">↗</span>
+                <span aria-hidden="true">↗</span>
                 </span>
                 <strong>{nombre}</strong>
                 <span className="invitacion-canal">{canal.invitacion}</span>
               </EnlaceExterno>
             );
           })}
-        </nav>
+        </div>
       </div>
     </SeccionPortafolio>
   );
