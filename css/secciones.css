@@ -31,8 +31,6 @@
 .seccion-contenido {
   padding: clamp(48px, 5vw, 72px) var(--margen-seccion);
   border-inline: 1px solid var(--borde);
-  content-visibility: auto;
-  contain-intrinsic-size: 1200px;
 }
 
 .cabecera-seccion {

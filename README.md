@@ -17,6 +17,6 @@ This portfolio is a static site built with plain **HTML, CSS and JavaScript**. I
 
 - `index.html` — page structure and content
 - `css/` — theme, layout and section styles
-- `js/` — language switching, navigation, scroll spy and ASCII animation
+- `js/` — language switching, navigation, scroll spy, scroll reveal and ASCII animation
 - `assets/` — images, logos and fonts
 - `tests/` — Node tests for the ASCII frame generator

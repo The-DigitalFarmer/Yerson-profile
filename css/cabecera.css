@@ -6,7 +6,6 @@
   height: var(--alto-cabecera);
   border-bottom: 1px solid var(--borde-cabecera);
   background: var(--fondo-cabecera);
-  backdrop-filter: blur(12px);
 }
 
 .contenido-cabecera {

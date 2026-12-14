@@ -1,5 +1,4 @@
 .fondo-ascii {
-  --paso-cuadricula-ascii: clamp(12px, 1.2vw, 20px);
   --posicion-x-figura: min(82%, calc(50% + 454px));
   --posicion-y-figura: 30%;
   inset: 0;
@@ -9,23 +8,10 @@
   user-select: none;
 }
 
-.fondo-ascii::before,
 .fondo-ascii::after {
   content: "";
   position: absolute;
   inset: 0;
-}
-
-.fondo-ascii::before {
-  background-image:
-    linear-gradient(to right, var(--color-cuadricula) 1px, transparent 1px),
-    linear-gradient(var(--color-cuadricula) 1px, transparent 1px);
-  background-size: var(--paso-cuadricula-ascii) var(--paso-cuadricula-ascii);
-  background-position: center;
-  mask-image: radial-gradient(ellipse at 28% 50%, transparent 16%, #0007 50%, #000 83%);
-}
-
-.fondo-ascii::after {
   background: linear-gradient(to bottom, transparent 72%, var(--fondo-pagina));
 }
 

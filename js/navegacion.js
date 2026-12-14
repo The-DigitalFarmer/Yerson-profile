@@ -5,7 +5,7 @@ function obtenerSecciones() {
   return IDS_SECCIONES.map((id) => document.getElementById(id)).filter(Boolean);
 }
 
-export function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones()) {
+export function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones(), margenAncla) {
   const { innerHeight: altoVentana, scrollY } = window;
   const altoPagina = document.documentElement.scrollHeight;
 
@@ -17,9 +17,9 @@ export function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones())
   }
 
   const primeraSeccion = secciones[0];
-  const margenAncla = primeraSeccion ? parseFloat(getComputedStyle(primeraSeccion).scrollMarginTop) : 0;
+  const margen = margenAncla ?? (primeraSeccion ? parseFloat(getComputedStyle(primeraSeccion).scrollMarginTop) : 0);
   // El enlace activo sigue la posición de las anclas bajo la cabecera.
-  const umbral = Math.max(altoCabecera, margenAncla || 0) + 2;
+  const umbral = Math.max(altoCabecera, margen || 0) + 2;
   return secciones.findLast((elemento) => elemento.getBoundingClientRect().top <= umbral)?.id ?? ID_INICIO;
 }
 
@@ -58,6 +58,7 @@ export function iniciarNavegacion() {
   window.addEventListener("pagehide", cerrarMenu, opciones);
 
   const secciones = obtenerSecciones();
+  const margenAncla = secciones[0] ? parseFloat(getComputedStyle(secciones[0]).scrollMarginTop) : 0;
   let fotograma;
   let ultimaSeccion = ID_INICIO;
 
@@ -73,7 +74,7 @@ export function iniciarNavegacion() {
 
   function actualizarSeccion() {
     fotograma = undefined;
-    const siguiente = leerSeccionVisible(cabecera?.offsetHeight ?? 0, secciones);
+    const siguiente = leerSeccionVisible(cabecera?.offsetHeight ?? 0, secciones, margenAncla);
     if (siguiente === ultimaSeccion) return;
     ultimaSeccion = siguiente;
     marcarSeccionActiva(siguiente);
