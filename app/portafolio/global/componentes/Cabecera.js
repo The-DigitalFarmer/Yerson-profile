@@ -19,7 +19,7 @@ export default function Cabecera({ idioma }) {
       <div className="contenido-cabecera">
         <a className="marca" href={`#${idInicio}`} aria-label={textos.inicio} onClick={cerrarMenu}>
           <img src="/assets/svg/tejonBlack.png" alt="" width={32} height={32} loading="lazy" />
-          <span>Renegade</span>
+          <span>Renegado</span>
         </a>
         <div className="controles-cabecera">
           <nav id="main-navigation" className="navegacion-escritorio" aria-label={textos.navegacionPrincipal}>

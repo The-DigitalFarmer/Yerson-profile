@@ -14,7 +14,7 @@ export default function PieDePagina() {
         <div className="marca-pie">
           <a href={`#${idInicio}`} aria-label="DigitalFarmer, inicio">
             <img src="/assets/svg/avatar.svg" alt="" width={44} height={44} loading="lazy" />
-            <strong>Renegade</strong>
+            <strong>Renegado</strong>
           </a>
           <p>Python, APIs, and automation</p>
         </div>
@@ -34,7 +34,7 @@ export default function PieDePagina() {
         </nav>
       </div>
       <div className="datos-pie">
-        <span className="nombre-pie">Renegade Foundation</span>
+        <span className="nombre-pie">Renegado Foundation</span>
         <span className="derechos-pie">
           © <AnioCopyright anioInicial={new Date().getFullYear()} />
         </span>
