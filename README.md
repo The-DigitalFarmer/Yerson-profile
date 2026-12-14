@@ -11,7 +11,12 @@ You can find me on:
 * [GitHub as @The-DigitalFarmer (you are here)](https://github.com/The-DigitalFarmer)
 * [LinkedIn](https://linkedin.com/in/yerson-cabrera-88439b401)
 
-```sh
-npm ci
-npm run dev
-```
+## Stack
+
+This portfolio is a static site built with plain **HTML, CSS and JavaScript**. It has no framework or runtime dependencies.
+
+- `index.html` — page structure and content
+- `css/` — theme, layout and section styles
+- `js/` — language switching, navigation, scroll spy and ASCII animation
+- `assets/` — images, logos and fonts
+- `tests/` — Node tests for the ASCII frame generator

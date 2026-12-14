@@ -8,7 +8,7 @@ import {
   filasFigura,
   fotogramasPorCiclo,
   obtenerFotogramaAscii,
-} from "../app/portafolio/global/logica/animacion-ascii.js";
+} from "../js/animacion-ascii.js";
 
 test("el fondo ASCII es reproducible y usa un solo carácter por celda", () => {
   for (const [generar, columnas, filas] of [

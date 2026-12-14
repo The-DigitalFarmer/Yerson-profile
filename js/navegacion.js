@@ -1,0 +1,94 @@
+const ID_INICIO = "Home";
+const IDS_SECCIONES = ["Home", "About Me", "Projects", "Certificates", "Contact"];
+
+function obtenerSecciones() {
+  return IDS_SECCIONES.map((id) => document.getElementById(id)).filter(Boolean);
+}
+
+export function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones()) {
+  const { innerHeight: altoVentana, scrollY } = window;
+  const altoPagina = document.documentElement.scrollHeight;
+
+  if (scrollY > 0 && scrollY + altoVentana >= altoPagina - 1) {
+    const destino = secciones.find(({ id }) => `#${id}` === window.location.hash);
+    const arriba = destino?.getBoundingClientRect().top;
+    if (arriba >= altoCabecera && arriba < altoVentana) return destino.id;
+    return secciones.at(-1)?.id ?? ID_INICIO;
+  }
+
+  const primeraSeccion = secciones[0];
+  const margenAncla = primeraSeccion ? parseFloat(getComputedStyle(primeraSeccion).scrollMarginTop) : 0;
+  // El enlace activo sigue la posición de las anclas bajo la cabecera.
+  const umbral = Math.max(altoCabecera, margenAncla || 0) + 2;
+  return secciones.findLast((elemento) => elemento.getBoundingClientRect().top <= umbral)?.id ?? ID_INICIO;
+}
+
+export function iniciarNavegacion() {
+  const cabecera = document.querySelector(".cabecera");
+  const menu = document.getElementById("mobile-menu");
+  const controlMenu = menu?.querySelector("summary");
+  const enlaces = document.querySelectorAll("[data-navegacion] a");
+
+  function cerrarMenu() {
+    if (menu) menu.open = false;
+  }
+
+  document.querySelectorAll("[data-navegacion] a, [data-cerrar-menu]").forEach((enlace) => {
+    enlace.addEventListener("click", cerrarMenu);
+  });
+
+  const eventos = new AbortController();
+  const opciones = { signal: eventos.signal };
+
+  function cerrarConEscape(evento) {
+    if (evento.key !== "Escape" || !menu?.open) return;
+    cerrarMenu();
+    controlMenu?.focus();
+  }
+
+  function cerrarAlPulsarFuera(evento) {
+    if (!cabecera?.contains(evento.target)) cerrarMenu();
+  }
+
+  const pantallaMovil = window.matchMedia("(max-width: 1020px)");
+
+  document.addEventListener("keydown", cerrarConEscape, opciones);
+  document.addEventListener("click", cerrarAlPulsarFuera, opciones);
+  pantallaMovil.addEventListener("change", cerrarMenu, opciones);
+  window.addEventListener("pagehide", cerrarMenu, opciones);
+
+  const secciones = obtenerSecciones();
+  let fotograma;
+  let ultimaSeccion = ID_INICIO;
+
+  function marcarSeccionActiva(id) {
+    enlaces.forEach((enlace) => {
+      const activo = enlace.getAttribute("href") === `#${id}`;
+      enlace.classList.toggle("enlace-activo", activo);
+
+      if (activo) enlace.setAttribute("aria-current", "location");
+      else enlace.removeAttribute("aria-current");
+    });
+  }
+
+  function actualizarSeccion() {
+    fotograma = undefined;
+    const siguiente = leerSeccionVisible(cabecera?.offsetHeight ?? 0, secciones);
+    if (siguiente === ultimaSeccion) return;
+    ultimaSeccion = siguiente;
+    marcarSeccionActiva(siguiente);
+  }
+
+  function programarActualizacion() {
+    fotograma ??= requestAnimationFrame(actualizarSeccion);
+  }
+
+  window.addEventListener("scroll", programarActualizacion, { ...opciones, passive: true });
+  window.addEventListener("resize", programarActualizacion, opciones);
+  window.addEventListener("hashchange", programarActualizacion, opciones);
+  window.addEventListener("pageshow", programarActualizacion, opciones);
+  window.addEventListener("idioma-cambiado", programarActualizacion, opciones);
+
+  marcarSeccionActiva(ultimaSeccion);
+  actualizarSeccion();
+}
