@@ -6,8 +6,8 @@
   margin-top: clamp(24px, 3vw, 36px);
   padding: 0;
   list-style: none;
-  border: 1px solid var(--borde-intenso);
-  background: var(--fondo-tarjeta);
+  border: 1px solid var(--marron);
+  background: var(--negro);
 }
 
 .cuadro-stack {
@@ -17,7 +17,7 @@
   aspect-ratio: 5 / 4;
   min-width: 0;
   padding: 10px;
-  border-right: 1px solid var(--borde);
+  border-right: 1px solid var(--gris-oscuro);
 }
 
 .cuadro-stack:last-child {
@@ -39,7 +39,7 @@
   }
 
   .cuadro-stack {
-    border-bottom: 1px solid var(--borde);
+    border-bottom: 1px solid var(--gris-oscuro);
   }
 
   .cuadro-stack:nth-child(3n) {

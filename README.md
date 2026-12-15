@@ -16,7 +16,6 @@ You can find me on:
 This portfolio is a static site built with plain **HTML, CSS and JavaScript**. It has no framework or runtime dependencies.
 
 - `index.html` — page structure and content
-- `css/` — theme, layout and section styles
-- `js/` — language switching, navigation, scroll spy, scroll reveal and ASCII animation
+- `css/` — theme, layout and section styles (including the Vim-inspired layer)
+- `js/` — language switching, navigation and scroll spy, and the footer ruler
 - `assets/` — images, logos and fonts
-- `tests/` — Node tests for the ASCII frame generator

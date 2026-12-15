@@ -1,7 +1,6 @@
-import { iniciarAnimacionScroll } from "./animacion-scroll.js";
-import { iniciarFondoAscii } from "./fondo-ascii.js";
 import { iniciarIdioma } from "./idioma.js";
 import { iniciarNavegacion } from "./navegacion.js";
+import { iniciarEstadoPie } from "./pie-de-pagina.js";
 
 function actualizarAnio() {
   const anio = document.getElementById("anio-copyright");
@@ -12,6 +11,5 @@ actualizarAnio();
 window.addEventListener("pageshow", actualizarAnio);
 
 iniciarIdioma();
-iniciarFondoAscii();
 iniciarNavegacion();
-iniciarAnimacionScroll();
+iniciarEstadoPie();

@@ -16,19 +16,19 @@ body {
   margin: 0;
   max-width: 100%;
   overflow-x: clip;
-  background: var(--fondo-pagina);
+  background: var(--negro);
 }
 
 body {
-  color: var(--texto);
+  color: var(--blanco-roto);
   font-family: var(--fuente-texto);
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: var(--espaciado-texto);
+  letter-spacing: .055em;
 }
 
 p {
-  color: var(--texto-cuerpo);
+  color: var(--gris);
   font-size: .9rem;
   line-height: 1.65;
   letter-spacing: -.02em;
@@ -47,13 +47,13 @@ a {
 
 a:focus-visible,
 summary:focus-visible {
-  outline: 2px solid var(--texto);
+  outline: 2px solid var(--blanco-roto);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--fondo-seleccion);
-  color: var(--texto-seleccion);
+  background: var(--marron);
+  color: var(--blanco);
 }
 
 ::-webkit-scrollbar {
@@ -62,11 +62,11 @@ summary:focus-visible {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-barra-desplazamiento);
+  background: var(--carbon);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--borde-intenso);
+  background: var(--marron);
 }
 
 .enlace-saltar {
@@ -75,8 +75,8 @@ summary:focus-visible {
   left: 20px;
   z-index: 30;
   padding: 12px 16px;
-  background: var(--texto);
-  color: var(--fondo-pagina);
+  background: var(--blanco-roto);
+  color: var(--negro);
 }
 
 .enlace-saltar:focus {
@@ -166,13 +166,13 @@ h3 {
 
 .boton-principal {
   padding-inline: 24px;
-  background: var(--fondo-boton-principal-hover);
-  box-shadow: var(--sombra-boton-principal);
-  color: var(--texto-boton-principal);
+  background: var(--naranja);
+  box-shadow: 0 1px 14px #f74c004d;
+  color: var(--negro-calido);
 }
 
 .boton-principal:hover {
-  background: var(--fondo-pagina);
+  background: var(--negro);
   color: #fff;
   border-color: #fff;
 }
@@ -185,13 +185,13 @@ h3 {
 }
 
 .boton-secundario {
-  border-color: var(--borde-boton-secundario);
-  background: var(--fondo-tarjeta);
-  color: var(--texto);
+  border-color: var(--marron);
+  background: var(--negro);
+  color: var(--blanco-roto);
 }
 
 .boton-secundario:hover {
-  background: var(--gris-hover-suave);
+  background: var(--marron);
 }
 
 @media (max-width: 380px) {

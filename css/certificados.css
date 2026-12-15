@@ -4,14 +4,14 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  border: 1px solid var(--borde);
+  border: 1px solid var(--gris-oscuro);
 }
 
 .tarjeta-certificado {
   display: flex;
   min-width: 0;
   border: 0;
-  border-right: 1px solid var(--borde);
+  border-right: 1px solid var(--gris-oscuro);
   background: transparent;
 }
 
@@ -42,14 +42,14 @@
 }
 
 .flecha-certificado {
-  color: var(--texto-tenue);
+  color: var(--gris-claro);
   font-size: 16px;
   line-height: 1;
 }
 
 .enlace-certificado:hover .flecha-certificado,
 .enlace-certificado:focus-visible .flecha-certificado {
-  color: var(--texto);
+  color: var(--blanco-roto);
   translate: 2px -2px;
 }
 
@@ -67,7 +67,7 @@
 }
 
 .nombre-certificado {
-  color: var(--texto-cuerpo);
+  color: var(--gris);
   font-size: 1rem;
   line-height: 1.5;
   text-wrap: balance;
@@ -80,7 +80,7 @@
 
   .tarjeta-certificado {
     border-right: 0;
-    border-bottom: 1px solid var(--borde);
+    border-bottom: 1px solid var(--gris-oscuro);
   }
 
   .tarjeta-certificado:last-child {

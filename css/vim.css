@@ -1,0 +1,17 @@
+/* Capa de detalles inspirados en la interfaz de Vim. */
+
+/* Sin píldoras redondeadas: bloques de terminal. */
+.selector-idioma,
+.selector-idioma button {
+  border-radius: 0;
+}
+
+/* Marcador de Vim en el nombre de cada sección. */
+.etiqueta-seccion::before {
+  content: '$';
+  display: inline-block;
+  min-width: 2ch;
+  margin-right: 10px;
+  color: var(--naranja);
+  text-align: right;
+}

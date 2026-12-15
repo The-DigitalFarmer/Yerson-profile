@@ -1,14 +1,13 @@
 @import "./tema.css";
 @import "./global.css";
 @import "./secciones.css";
-@import "./animacion-scroll.css";
 @import "./cabecera.css";
 @import "./navegacion.css";
 @import "./pie-de-pagina.css";
 @import "./presentacion.css";
-@import "./fondo-ascii.css";
 @import "./habilidades.css";
 @import "./perfil.css";
 @import "./proyectos.css";
 @import "./certificados.css";
 @import "./contacto.css";
+@import "./vim.css";

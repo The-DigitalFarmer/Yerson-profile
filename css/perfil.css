@@ -10,7 +10,7 @@
 
 .introduccion-enfoques {
   min-width: 0;
-  border: 1px solid var(--borde);
+  border: 1px solid var(--gris-oscuro);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -20,7 +20,7 @@
 
 .etiqueta-enfoque {
   margin: 0 0 28px;
-  color: var(--texto-tenue);
+  color: var(--gris-claro);
   font: 500 11px/1.7 var(--fuente-mono);
   letter-spacing: 1px;
 }
@@ -40,7 +40,7 @@
 
 .texto-introduccion-enfoques {
   margin: 0 0 40px;
-  color: var(--texto-cuerpo);
+  color: var(--gris);
 }
 
 .tarjeta-enfoque {
@@ -52,14 +52,14 @@
 
 .tarjeta-enfoque h3 {
   margin: 0 0 20px;
-  color: var(--texto);
+  color: var(--blanco-roto);
   letter-spacing: -.5px;
   text-wrap: balance;
 }
 
 .descripcion-enfoque {
   margin: 0 0 32px;
-  color: var(--texto-cuerpo);
+  color: var(--gris);
 }
 
 .etiquetas-enfoque {
@@ -69,7 +69,7 @@
   margin: auto 0 0;
   padding: 0;
   list-style: none;
-  color: var(--texto-tenue);
+  color: var(--gris-claro);
   font: 11px/1.7 var(--fuente-mono);
 }
 
@@ -88,12 +88,12 @@
   padding: 0 22px;
   font-size: .82rem;
   font-weight: 600;
-  border: 1px solid var(--borde);
+  border: 1px solid var(--gris-oscuro);
   color: #0b0c0e;
 }
 
 .enlaces-enfoques a:hover {
-  background: var(--fondo-pagina);
+  background: var(--negro);
   color: #fff;
   border-color: #fff;
 }

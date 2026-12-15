@@ -62,10 +62,6 @@
   <main>
     <section id="Home" class="presentacion" aria-labelledby="hero-title">
       <div class="distribucion-presentacion">
-        <div class="fondo-ascii" aria-hidden="true">
-          <div class="campo-ascii" id="campo-ascii"></div>
-          <div class="figura-ascii" id="figura-ascii"></div>
-        </div>
         <div class="texto-presentacion">
           <h1 id="hero-title">
             <span><span class="rol-presentacion" data-i18n="presentacion.titulo.0">Self-Taught</span><span class="rol-backend" data-i18n="presentacion.titulo.1"> Backend</span></span><span data-i18n="presentacion.titulo.2"> Developer.</span>
@@ -288,14 +284,13 @@
     </div>
   </main>
 
-  <div class="marco-contenido">
-    <footer class="pie-de-pagina">
+  <footer class="pie-de-pagina">
+    <div class="marco-contenido">
       <div class="cuadricula-pie">
-        <div class="marca-pie">
+        <div class="columna-pie">
           <a href="#Home" aria-label="DigitalFarmer, home" data-i18n-aria-label="pie.inicio" data-cerrar-menu>
-            <strong>Renegado</strong>
+            <h3>PYTHON, APIS, and AUTOMATION</h3>
           </a>
-          <p data-i18n="pie.descripcion">Python, APIs, and automation</p>
         </div>
         <nav class="columna-pie" aria-label="Explore the portfolio" data-i18n-aria-label="pie.explorar">
           <h3 data-i18n="pie.tituloExplorar">EXPLORE</h3>
@@ -311,13 +306,31 @@
           <a href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer"><span>GitHub</span> <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
-      <div class="datos-pie">
-        <span class="nombre-pie">Renegade Programmer</span>
+    </div>
+
+    <div class="datos-pie" aria-hidden="true">
+      <span class="modo-pie">RENEGADO</span>
+      <span class="rama-pie">main</span>
+      <span class="archivo-pie">index.html</span>
+      <span class="ruta-estado-pie">yerson-profile</span>
+      <span class="relleno-pie"></span>
+      <span class="info-pie">utf-8</span>
+      <span class="info-pie">unix</span>
+      <span class="info-pie">html</span>
+      <span class="regla-pie" id="linea-pie">1,1</span>
+      <span class="regla-pie regla-porcentaje-pie" id="porcentaje-pie">Top</span>
+    </div>
+
+    <div class="linea-comando-pie">
+      <span class="creditos-pie">
         <span class="derechos-pie">© <span id="anio-copyright">2026</span></span>
-        <a class="enlace-inicio-pie" href="#Home"><span data-i18n="pie.volverArriba">Back to top</span> <span aria-hidden="true">↑</span></a>
-      </div>
-    </footer>
-  </div>
+        <span class="nombre-pie">Renegade Programmer</span>
+      </span>
+      <a class="enlace-inicio-pie" href="#Home">
+        <span class="simbolo-comando-pie" aria-hidden="true">:</span><span class="comando-pie" data-i18n="pie.volverArriba">Back to top</span><span class="cursor-pie" aria-hidden="true"></span>
+      </a>
+    </div>
+  </footer>
 
   <script type="module" src="js/main.js"></script>
 </body>

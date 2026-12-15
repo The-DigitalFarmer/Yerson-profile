@@ -14,7 +14,7 @@
   left: 50%;
   width: 100vw;
   translate: -50% 0;
-  border-bottom: 1px solid var(--borde);
+  border-bottom: 1px solid var(--gris-oscuro);
   pointer-events: none;
 }
 
@@ -24,13 +24,13 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: var(--fondo-pagina);
+  background: var(--negro);
 }
 
 /* Componentes compartidos de las secciones centrales. */
 .seccion-contenido {
   padding: clamp(48px, 5vw, 72px) var(--margen-seccion);
-  border-inline: 1px solid var(--borde);
+  border-inline: 1px solid var(--gris-oscuro);
 }
 
 .cabecera-seccion {
@@ -59,8 +59,8 @@
 .tarjeta-proyecto,
 .tarjeta-certificado {
   min-width: 0;
-  border: 1px solid var(--borde);
-  background: var(--fondo-tarjeta);
+  border: 1px solid var(--gris-oscuro);
+  background: var(--negro);
 }
 
 .tarjeta-enfoque:hover,
@@ -68,11 +68,11 @@
 .tarjeta-proyecto:focus-within,
 .tarjeta-certificado:hover,
 .tarjeta-certificado:focus-within {
-  background: var(--gris-hover-suave);
+  background: var(--grafito);
 }
 
 .texto-cuerpo {
   margin: 0;
-  color: var(--texto-cuerpo);
+  color: var(--gris);
   overflow-wrap: anywhere;
 }

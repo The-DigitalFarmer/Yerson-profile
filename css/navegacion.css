@@ -27,6 +27,10 @@
   color: #fff;
 }
 
+.cabecera nav .enlace-activo {
+  background: var(--marron);
+}
+
 .menu-movil {
   display: none;
 }
@@ -52,7 +56,7 @@
     padding: 0;
     border: 0;
     background: transparent;
-    color: var(--texto);
+    color: var(--blanco-roto);
     cursor: pointer;
     list-style: none;
   }
@@ -84,8 +88,8 @@
     max-height: calc(100svh - var(--alto-cabecera));
     padding: 12px var(--margen-pagina) 20px;
     overflow-y: auto;
-    background: var(--fondo-pagina);
-    border-bottom: 1px solid var(--borde);
+    background: var(--negro);
+    border-bottom: 1px solid var(--gris-oscuro);
     font-size: 15px;
   }
 
