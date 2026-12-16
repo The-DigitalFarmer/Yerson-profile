@@ -1,6 +1,5 @@
 import { iniciarIdioma } from "./idioma.js";
-import { iniciarNavegacion } from "./navegacion.js";
-import { iniciarEstadoPie } from "./pie-de-pagina.js";
+import { construirNavegacion, iniciarNavegacion } from "./navegacion.js";
 
 function actualizarAnio() {
   const anio = document.getElementById("anio-copyright");
@@ -10,6 +9,6 @@ function actualizarAnio() {
 actualizarAnio();
 window.addEventListener("pageshow", actualizarAnio);
 
+construirNavegacion();
 iniciarIdioma();
 iniciarNavegacion();
-iniciarEstadoPie();

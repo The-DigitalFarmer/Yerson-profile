@@ -1,10 +1,10 @@
 import { TEXTOS } from "./textos.js";
 
-export const IDIOMAS = ["en", "es"];
-export const IDIOMA_PREDETERMINADO = "en";
-export const COOKIE_IDIOMA = "idioma";
+const IDIOMAS = ["en", "es"];
+const IDIOMA_PREDETERMINADO = "en";
+const COOKIE_IDIOMA = "idioma";
 
-export function normalizarIdioma(valor) {
+function normalizarIdioma(valor) {
   return IDIOMAS.includes(valor) ? valor : IDIOMA_PREDETERMINADO;
 }
 
@@ -22,7 +22,7 @@ function resolverRuta(objeto, ruta) {
   return ruta.split(".").reduce((valor, clave) => valor?.[clave], objeto);
 }
 
-export function aplicarIdioma(codigo) {
+function aplicarIdioma(codigo) {
   const idioma = normalizarIdioma(codigo);
   const textos = TEXTOS[idioma];
 

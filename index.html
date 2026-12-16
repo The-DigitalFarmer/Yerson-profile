@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171717">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Yerson's portfolio: Python, APIs and tools to build new ideas.">
-  <title>Yerson - Profile</title>
+  <meta name="description" content="">
+  <title></title>
   <link rel="icon" type="image/svg+xml" href="/assets/svg/logo-terminal.svg?v=3" sizes="any">
-  <link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" sizes="32x32">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
   <link rel="preload" as="image" href="/assets/svg/gilfoyle.svg" fetchpriority="high">
-  <link rel="stylesheet" href="css/portafolio.css">
+  <link rel="stylesheet" href="css/estilos.css">
   <script>
     (function () {
       try {
@@ -22,58 +22,44 @@
   </script>
 </head>
 <body>
-  <a class="enlace-saltar" href="#Home" data-i18n="saltarContenido">Skip to content</a>
-
   <header class="cabecera">
     <div class="contenido-cabecera">
-      <a class="marca" href="#Home" aria-label="DigitalFarmer, home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
+      <a class="marca" href="#Home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
         <img src="/assets/svg/logo-terminal.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
-        <span>RenegaDev</span>
+        <span data-i18n="cabecera.marca"></span>
       </a>
       <div class="controles-cabecera">
-        <nav id="main-navigation" class="navegacion-escritorio" aria-label="Main navigation" data-i18n-aria-label="cabecera.navegacionPrincipal" data-navegacion>
-          <a href="#Home" class="enlace-activo" aria-current="location" data-i18n="secciones.Home">Home</a>
-          <a href="#About Me" data-i18n="secciones.About Me">About Me</a>
-          <a href="#Projects" data-i18n="secciones.Projects">Projects</a>
-          <a href="#Certificates" data-i18n="secciones.Certificates">Certificates</a>
-          <a href="#Contact" data-i18n="secciones.Contact">Contact</a>
-        </nav>
-        <div class="selector-idioma" role="group" aria-label="Change language" data-i18n-aria-label="cabecera.idioma">
-          <button type="button" data-idioma="en" class="idioma-activo" aria-pressed="true">EN</button>
-          <button type="button" data-idioma="es" aria-pressed="false">ES</button>
+        <nav id="main-navigation" class="navegacion-escritorio" data-i18n-aria-label="cabecera.navegacionPrincipal" data-navegacion></nav>
+        <div class="selector-idioma" role="group" data-i18n-aria-label="cabecera.idioma">
+          <button type="button" data-idioma="en" class="idioma-activo" aria-pressed="true" data-i18n="cabecera.idiomas.en"></button>
+          <button type="button" data-idioma="es" aria-pressed="false" data-i18n="cabecera.idiomas.es"></button>
         </div>
       </div>
       <details id="mobile-menu" class="menu-movil">
-        <summary class="control-menu" aria-label="Navigation menu" aria-controls="mobile-navigation" data-i18n-aria-label="cabecera.menu">
+        <summary class="control-menu" aria-controls="mobile-navigation" data-i18n-aria-label="cabecera.menu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
         </summary>
-        <nav id="mobile-navigation" aria-label="Mobile navigation" data-i18n-aria-label="cabecera.navegacionMovil" data-navegacion>
-          <a href="#Home" class="enlace-activo" aria-current="location" data-i18n="secciones.Home">Home</a>
-          <a href="#About Me" data-i18n="secciones.About Me">About Me</a>
-          <a href="#Projects" data-i18n="secciones.Projects">Projects</a>
-          <a href="#Certificates" data-i18n="secciones.Certificates">Certificates</a>
-          <a href="#Contact" data-i18n="secciones.Contact">Contact</a>
-        </nav>
+        <nav id="mobile-navigation" data-i18n-aria-label="cabecera.navegacionMovil" data-navegacion></nav>
       </details>
     </div>
   </header>
 
   <main>
-    <section id="Home" class="presentacion" aria-labelledby="hero-title">
-      <div class="distribucion-presentacion">
+    <section id="Home" class="presentacion" data-seccion="inicio" aria-labelledby="hero-title">
+      <div class="contenedor distribucion-presentacion">
         <div class="texto-presentacion">
           <h1 id="hero-title">
-            <span><span class="rol-presentacion" data-i18n="presentacion.titulo.0">Self-Taught</span><span class="rol-backend" data-i18n="presentacion.titulo.1"> Backend</span></span><span data-i18n="presentacion.titulo.2"> Developer.</span>
+            <span><span class="rol-presentacion" data-i18n="presentacion.titulo.0"></span><span class="rol-backend" data-i18n="presentacion.titulo.1"></span></span><span data-i18n="presentacion.titulo.2"></span>
           </h1>
-          <p class="descripcion-presentacion" data-i18n="presentacion.descripcion">I design and implement logical architecture, APIs, and databases.</p>
+          <p class="descripcion-presentacion" data-i18n="presentacion.descripcion"></p>
           <div class="acciones-presentacion">
-            <a class="boton boton-principal" href="#Projects"><span class="icono-reproducir" aria-hidden="true"></span> <span data-i18n="presentacion.explorarProyectos">Explore my projects</span></a>
-            <a class="boton boton-secundario" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" data-i18n="presentacion.queRol">What is my role?</a>
+            <a class="boton boton-principal" href="#Projects"><span class="icono-reproducir" aria-hidden="true"></span> <span data-i18n="presentacion.explorarProyectos"></span></a>
+            <a class="boton boton-secundario" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" data-i18n="presentacion.queRol"></a>
           </div>
           <div class="deririgir-presentacion">
-            <a class="explorar-enlaces" data-i18n="presentacion.marca">yersonCabrera</a>
-            <a class="explorar-enlaces explorar-habilidades" href="#About Me" data-i18n="presentacion.descubrirStack">Discover my stack</a>
+            <a class="explorar-enlaces" data-i18n="presentacion.marca"></a>
+            <a class="explorar-enlaces explorar-habilidades" href="#About" data-i18n="presentacion.descubrirStack"></a>
           </div>
         </div>
         <div class="zona-perfil">
@@ -82,7 +68,7 @@
             src="assets/svg/gilfoyle.svg"
             width="600"
             height="820"
-            alt="Gilfoyle with glasses, long hair and a plaid shirt."
+            alt=""
             loading="lazy"
             fetchpriority="high"
             data-i18n-alt="presentacion.retrato"
@@ -91,192 +77,188 @@
       </div>
     </section>
 
-    <div class="marco-contenido">
-      <section class="seccion-contenido superficie-seccion" id="About Me" aria-labelledby="about-title">
-        <p class="etiqueta-seccion" data-i18n="perfil.etiqueta">ABOUT</p>
+    <div class="contenedor">
+      <section class="seccion superficie-seccion" id="About" data-seccion="about" data-en-pie aria-labelledby="about-title">
         <div class="cuadricula-enfoques">
           <header class="introduccion-enfoques">
             <div>
-              <h2 id="about-title"><span data-i18n="perfil.titulo">My profile</span></h2>
-              <p class="texto-introduccion-enfoques" data-i18n="perfil.introduccion">From problem to code: this is how I think, build, and keep learning.</p>
+              <h2 id="about-title"><span data-i18n="perfil.titulo"></span></h2>
+              <p class="texto-introduccion-enfoques" data-i18n="perfil.introduccion"></p>
             </div>
-            <nav class="enlaces-enfoques" aria-label="Explore the portfolio" data-i18n-aria-label="perfil.explorar">
-              <a href="#Certificates" data-i18n="perfil.verCertificados">View certificates</a>
+            <nav class="enlaces-enfoques" data-i18n-aria-label="perfil.explorar">
+              <a href="#Certificates" data-i18n="perfil.verCertificados"></a>
             </nav>
           </header>
 
-          <article class="tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.0.etiqueta">SOFTWARE DESIGN</p>
-            <h3 data-i18n="perfil.enfoques.0.titulo">Architecture with intent</h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.0.descripcion">Before writing code, I seek to understand the problem. I separate responsibilities and keep business logic independent of the tools, in order to build applications that can evolve with clarity.</p>
-            <ul class="etiquetas-enfoque" aria-label="Architecture with intent" data-i18n-aria-label="perfil.enfoques.0.titulo">
-              <li data-i18n="perfil.enfoques.0.etiquetas.0">clean architecture</li>
-              <li data-i18n="perfil.enfoques.0.etiquetas.1">SOLID</li>
-              <li data-i18n="perfil.enfoques.0.etiquetas.2">hexagonal</li>
+          <article class="tarjeta tarjeta-enfoque">
+            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.0.etiqueta"></p>
+            <h3 data-i18n="perfil.enfoques.0.titulo"></h3>
+            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.0.descripcion"></p>
+            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.0.titulo">
+              <li data-i18n="perfil.enfoques.0.etiquetas.0"></li>
+              <li data-i18n="perfil.enfoques.0.etiquetas.1"></li>
+              <li data-i18n="perfil.enfoques.0.etiquetas.2"></li>
             </ul>
           </article>
 
-          <article class="tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.1.etiqueta">BACKEND DEVELOPMENT</p>
-            <h3 data-i18n="perfil.enfoques.1.titulo">APIs and business logic</h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.1.descripcion">I turn needs into services with Python and FastAPI. I take care of validation, responses and error handling so every endpoint is predictable, from request to response.</p>
-            <ul class="etiquetas-enfoque" aria-label="APIs and business logic" data-i18n-aria-label="perfil.enfoques.1.titulo">
-              <li data-i18n="perfil.enfoques.1.etiquetas.0">python</li>
-              <li data-i18n="perfil.enfoques.1.etiquetas.1">fastapi</li>
-              <li data-i18n="perfil.enfoques.1.etiquetas.2">postman</li>
+          <article class="tarjeta tarjeta-enfoque">
+            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.1.etiqueta"></p>
+            <h3 data-i18n="perfil.enfoques.1.titulo"></h3>
+            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.1.descripcion"></p>
+            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.1.titulo">
+              <li data-i18n="perfil.enfoques.1.etiquetas.0"></li>
+              <li data-i18n="perfil.enfoques.1.etiquetas.1"></li>
+              <li data-i18n="perfil.enfoques.1.etiquetas.2"></li>
             </ul>
           </article>
 
-          <article class="tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.2.etiqueta">CONTINUOUS LEARNING</p>
-            <h3 data-i18n="perfil.enfoques.2.titulo">Learning by building</h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.2.descripcion">I read documentation, try ideas and turn what I learn into projects. When something fails, I break the problem down and look for the cause. Curiosity is part of the stack too.</p>
-            <ul class="etiquetas-enfoque" aria-label="Learning by building" data-i18n-aria-label="perfil.enfoques.2.titulo">
-              <li data-i18n="perfil.enfoques.2.etiquetas.0">self-taught</li>
-              <li data-i18n="perfil.enfoques.2.etiquetas.1">documentation</li>
-              <li data-i18n="perfil.enfoques.2.etiquetas.2">projects</li>
+          <article class="tarjeta tarjeta-enfoque">
+            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.2.etiqueta"></p>
+            <h3 data-i18n="perfil.enfoques.2.titulo"></h3>
+            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.2.descripcion"></p>
+            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.2.titulo">
+              <li data-i18n="perfil.enfoques.2.etiquetas.0"></li>
+              <li data-i18n="perfil.enfoques.2.etiquetas.1"></li>
+              <li data-i18n="perfil.enfoques.2.etiquetas.2"></li>
             </ul>
           </article>
 
-          <article class="tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.3.etiqueta">CODE QUALITY</p>
-            <h3 data-i18n="perfil.enfoques.3.titulo">Improve through iteration</h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.3.descripcion">I prioritize clear naming, focused functions, and an organization that is easy to follow. Each iteration is an opportunity to simplify the code and build a more maintainable foundation.</p>
-            <ul class="etiquetas-enfoque" aria-label="Improve through iteration" data-i18n-aria-label="perfil.enfoques.3.titulo">
-              <li data-i18n="perfil.enfoques.3.etiquetas.0">refactoring</li>
-              <li data-i18n="perfil.enfoques.3.etiquetas.1">clarity</li>
-              <li data-i18n="perfil.enfoques.3.etiquetas.2">maintainability</li>
+          <article class="tarjeta tarjeta-enfoque">
+            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.3.etiqueta"></p>
+            <h3 data-i18n="perfil.enfoques.3.titulo"></h3>
+            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.3.descripcion"></p>
+            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.3.titulo">
+              <li data-i18n="perfil.enfoques.3.etiquetas.0"></li>
+              <li data-i18n="perfil.enfoques.3.etiquetas.1"></li>
+              <li data-i18n="perfil.enfoques.3.etiquetas.2"></li>
             </ul>
           </article>
         </div>
 
-        <ul class="fila-stack" aria-label="Technologies" data-i18n-aria-label="perfil.tecnologias">
+        <ul class="fila-stack" data-i18n-aria-label="perfil.tecnologias">
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="Python" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.0">
           </li>
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="FastAPI" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.1">
           </li>
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="Docker" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.2">
           </li>
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="Postman" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.3">
           </li>
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="Claude Code" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.4">
           </li>
           <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/codex-dark.svg" alt="Codex" width="40" height="40" loading="lazy" decoding="async">
+            <img class="logo-herramienta" src="assets/stack-svg/codex-dark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.5">
           </li>
         </ul>
       </section>
 
-      <section class="seccion-contenido seccion-proyectos superficie-seccion" id="Projects" aria-labelledby="projects-title">
-        <p class="etiqueta-seccion" data-i18n="proyectos.etiqueta">PROJECTS</p>
+      <section class="seccion seccion-proyectos superficie-seccion" id="Projects" data-seccion="proyectos" data-en-pie aria-labelledby="projects-title">
         <div class="cabecera-seccion">
-          <h2 class="titulo-contenido" id="projects-title" data-i18n="proyectos.titulo">Featured projects</h2>
-          <a class="todos-los-proyectos" href="https://github.com/The-DigitalFarmer?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="proyectos.verTodos">View all</span> <span aria-hidden="true">→</span></a>
+          <h2 class="titulo-contenido" id="projects-title" data-i18n="proyectos.titulo"></h2>
+          <a class="todos-los-proyectos" href="https://github.com/The-DigitalFarmer?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="proyectos.verTodos"></span> <span aria-hidden="true">→</span></a>
         </div>
         <div class="cuadricula-proyectos">
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="harvest-api-title">
+          <a class="tarjeta tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="harvest-api-title">
             <div class="imagen-proyecto">
-              <img src="assets/webp/harvest-api-cover-v2.webp" width="1024" height="1536" alt="3D illustration of a server connected to inventory boxes, a point-of-sale terminal and a delivery van." loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.harvest.alt">
+              <img src="assets/webp/harvest-api-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.harvest.alt">
             </div>
             <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.harvest.tipo">Order management</p>
-              <h3 id="harvest-api-title" data-i18n="proyectos.tarjetas.harvest.nombre">Harvest API</h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.harvest.descripcion">Connects inventory, sales and deliveries to coordinate every order from purchase to delivery.</p>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.harvest.tipo"></p>
+              <h3 id="harvest-api-title" data-i18n="proyectos.tarjetas.harvest.nombre"></h3>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.harvest.descripcion"></p>
             </div>
           </a>
 
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="flowforge-title">
+          <a class="tarjeta tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="flowforge-title">
             <div class="imagen-proyecto">
-              <img src="assets/webp/flowforge-cover-v2.webp" width="1024" height="1536" alt="3D illustration of a webhook sending a signal to a gear, connected to a bell and a check mark." loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.flowforge.alt">
+              <img src="assets/webp/flowforge-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.flowforge.alt">
             </div>
             <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.flowforge.tipo">Automation</p>
-              <h3 id="flowforge-title" data-i18n="proyectos.tarjetas.flowforge.nombre">Flowforge</h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.flowforge.descripcion">Connects apps to automate repetitive tasks, like sending a notification when something changes.</p>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.flowforge.tipo"></p>
+              <h3 id="flowforge-title" data-i18n="proyectos.tarjetas.flowforge.nombre"></h3>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.flowforge.descripcion"></p>
             </div>
           </a>
 
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer/PyLearnAI" target="_blank" rel="noopener noreferrer" aria-labelledby="pylearnai-title">
+          <a class="tarjeta tarjeta-proyecto" href="https://github.com/The-DigitalFarmer/PyLearnAI" target="_blank" rel="noopener noreferrer" aria-labelledby="pylearnai-title">
             <div class="imagen-proyecto">
-              <img src="assets/webp/pylearnai-python-terminal-v2.webp" width="1024" height="1536" alt="A magnifying glass and a terminal connected to a module with the Python symbol. The screen shows sorted(scores, reverse=True)." loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.pylearnai.alt">
+              <img src="assets/webp/pylearnai-python-terminal-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.pylearnai.alt">
             </div>
             <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.pylearnai.tipo">In progress</p>
-              <h3 id="pylearnai-title" data-i18n="proyectos.tarjetas.pylearnai.nombre">PyLearnAI</h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.pylearnai.descripcion">Find Python functions and usage examples from the terminal, by name or by describing what you want to do.</p>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.pylearnai.tipo"></p>
+              <h3 id="pylearnai-title" data-i18n="proyectos.tarjetas.pylearnai.nombre"></h3>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.pylearnai.descripcion"></p>
             </div>
           </a>
         </div>
       </section>
 
-      <section class="seccion-contenido seccion-certificados superficie-seccion" id="Certificates" aria-labelledby="titulo-certificados">
-        <p class="etiqueta-seccion" id="titulo-certificados" data-i18n="certificados.etiqueta">CERTIFICATES</p>
+      <section class="seccion seccion-certificados superficie-seccion" id="Certificates" data-seccion="certificados" data-en-pie aria-labelledby="titulo-certificados">
+        <p class="etiqueta-seccion" id="titulo-certificados" data-i18n="certificados.etiqueta"></p>
         <ul class="cuadricula-certificados">
-          <li class="tarjeta-certificado">
-            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/12286-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View credential for Python Fundamentals" data-i18n-aria-label="certificados.credenciales.fundamentos-python.accion">
+          <li class="tarjeta tarjeta-certificado">
+            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/12286-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-python.accion">
               <span class="cabecera-certificado">
                 <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
                 <span class="flecha-certificado" aria-hidden="true">↗</span>
               </span>
               <span class="pie-certificado">
-                <span class="etiqueta-certificado">Platzi · 2026</span>
-                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-python.nombre">Python Fundamentals</span>
+                <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
+                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-python.nombre"></span>
               </span>
             </a>
           </li>
-          <li class="tarjeta-certificado">
-            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/11997-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View credential for Software Engineering Fundamentals" data-i18n-aria-label="certificados.credenciales.fundamentos-ingenieria-software.accion">
+          <li class="tarjeta tarjeta-certificado">
+            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/11997-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-ingenieria-software.accion">
               <span class="cabecera-certificado">
                 <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
                 <span class="flecha-certificado" aria-hidden="true">↗</span>
               </span>
               <span class="pie-certificado">
-                <span class="etiqueta-certificado">Platzi · 2026</span>
-                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-ingenieria-software.nombre">Software Engineering Fundamentals</span>
+                <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
+                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-ingenieria-software.nombre"></span>
               </span>
             </a>
           </li>
         </ul>
       </section>
 
-      <section class="seccion-contacto superficie-seccion" id="Contact" aria-labelledby="contact-title">
-        <p class="etiqueta-seccion" data-i18n="contacto.etiqueta">CONTACT</p>
+      <section class="seccion-contacto superficie-seccion" id="Contact" data-seccion="contacto" aria-labelledby="contact-title">
         <div class="distribucion-contacto">
           <div class="texto-contacto">
-            <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo">Networking</h2>
-            <p class="descripcion-contacto" data-i18n="contacto.descripcion">Do you have a project in mind or a challenge to solve? Let’s talk about how I can contribute from the backend</p>
+            <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo"></h2>
           </div>
-          <div class="canales-contacto" aria-label="CONTACT" data-i18n-aria-label="contacto.etiqueta">
-            <a class="canal-contacto canal-contacto--gmail" href="mailto:cabreralandayersondimer@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Yerson via Gmail" data-i18n-aria-label="contacto.canales.gmail.accesible">
+          <div class="canales-contacto" data-i18n-aria-label="contacto.etiqueta">
+            <a class="canal-contacto canal-contacto--gmail" href="mailto:cabreralandayersondimer@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.gmail.accesible">
               <span class="cabecera-canal">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M3 5h18v14H3Zm0 1 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter"></path>
                 </svg>
                 <span aria-hidden="true">↗</span>
               </span>
-              <strong>Gmail</strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.gmail.invitacion">Write to me</span>
+              <strong data-i18n="contacto.canales.gmail.nombre"></strong>
+              <span class="invitacion-canal" data-i18n="contacto.canales.gmail.invitacion"></span>
             </a>
-            <a class="canal-contacto" href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yerson on WhatsApp" data-i18n-aria-label="contacto.canales.whatsapp.accesible" data-enlace-whatsapp="https://wa.me/51980822924">
+            <a class="canal-contacto" href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.whatsapp.accesible" data-enlace-whatsapp="https://wa.me/51980822924">
               <span class="cabecera-canal">
                 <img class="logo-social" src="assets/svg/whatsapp.svg" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async">
                 <span aria-hidden="true">↗</span>
               </span>
-              <strong>WhatsApp</strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.whatsapp.invitacion">Let’s chat</span>
+              <strong data-i18n="contacto.canales.whatsapp.nombre"></strong>
+              <span class="invitacion-canal" data-i18n="contacto.canales.whatsapp.invitacion"></span>
             </a>
-            <a class="canal-contacto" href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer" aria-label="View Yerson’s LinkedIn profile" data-i18n-aria-label="contacto.canales.linkedin.accesible">
+            <a class="canal-contacto" href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.linkedin.accesible">
               <span class="cabecera-canal">
                 <img class="logo-social" src="assets/svg/linkedin.svg" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async">
                 <span aria-hidden="true">↗</span>
               </span>
-              <strong>LinkedIn</strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.linkedin.invitacion">Let’s connect</span>
+              <strong data-i18n="contacto.canales.linkedin.nombre"></strong>
+              <span class="invitacion-canal" data-i18n="contacto.canales.linkedin.invitacion"></span>
             </a>
           </div>
         </div>
@@ -285,50 +267,32 @@
   </main>
 
   <footer class="pie-de-pagina">
-    <div class="marco-contenido">
+    <div class="contenedor">
       <div class="cuadricula-pie">
         <div class="columna-pie">
-          <a href="#Home" aria-label="DigitalFarmer, home" data-i18n-aria-label="pie.inicio" data-cerrar-menu>
-            <h3>PYTHON, APIS, and AUTOMATION</h3>
+          <a href="#Home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
+            <h3 data-i18n="pie.descripcion"></h3>
           </a>
         </div>
-        <nav class="columna-pie" aria-label="Explore the portfolio" data-i18n-aria-label="pie.explorar">
-          <h3 data-i18n="pie.tituloExplorar">EXPLORE</h3>
-          <a href="#About Me" data-i18n="secciones.About Me">About Me</a>
-          <a href="#Projects" data-i18n="secciones.Projects">Projects</a>
-          <a href="#Certificates" data-i18n="secciones.Certificates">Certificates</a>
+        <nav class="columna-pie" data-i18n-aria-label="perfil.explorar" data-navegacion-pie>
+          <h3 data-i18n="pie.tituloExplorar"></h3>
         </nav>
-        <nav class="columna-pie" aria-label="Contact channels" data-i18n-aria-label="pie.contacto">
-          <h3 data-i18n="pie.tituloConectar">LET’S CONNECT</h3>
-          <a href="mailto:cabreralandayersondimer@gmail.com"><span>Gmail</span> <span aria-hidden="true">↗</span></a>
-          <a href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span> <span aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span> <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer"><span>GitHub</span> <span aria-hidden="true">↗</span></a>
+        <nav class="columna-pie" data-i18n-aria-label="pie.contacto">
+          <h3 data-i18n="pie.tituloConectar"></h3>
+          <a href="mailto:cabreralandayersondimer@gmail.com"><span data-i18n="contacto.canales.gmail.nombre"></span> <span aria-hidden="true">↗</span></a>
+          <a href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer"><span data-i18n="contacto.canales.whatsapp.nombre"></span> <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer"><span data-i18n="contacto.canales.linkedin.nombre"></span> <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer"><span data-i18n="pie.github"></span> <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
-    </div>
 
-    <div class="datos-pie" aria-hidden="true">
-      <span class="modo-pie">RENEGADO</span>
-      <span class="rama-pie">main</span>
-      <span class="archivo-pie">index.html</span>
-      <span class="ruta-estado-pie">yerson-profile</span>
-      <span class="relleno-pie"></span>
-      <span class="info-pie">utf-8</span>
-      <span class="info-pie">unix</span>
-      <span class="info-pie">html</span>
-      <span class="regla-pie" id="linea-pie">1,1</span>
-      <span class="regla-pie regla-porcentaje-pie" id="porcentaje-pie">Top</span>
-    </div>
-
-    <div class="linea-comando-pie">
-      <span class="creditos-pie">
-        <span class="derechos-pie">© <span id="anio-copyright">2026</span></span>
-        <span class="nombre-pie">Renegade Programmer</span>
-      </span>
-      <a class="enlace-inicio-pie" href="#Home">
-        <span class="simbolo-comando-pie" aria-hidden="true">:</span><span class="comando-pie" data-i18n="pie.volverArriba">Back to top</span><span class="cursor-pie" aria-hidden="true"></span>
-      </a>
+      <div class="pie-inferior">
+        <span class="creditos-pie">
+          <span><span data-i18n="pie.derechos"></span> <span id="anio-copyright"></span></span>
+          <span data-i18n="pie.creditos"></span>
+        </span>
+        <a class="enlace-inicio-pie" href="#Home" data-i18n="pie.volverArriba"></a>
+      </div>
     </div>
   </footer>
 

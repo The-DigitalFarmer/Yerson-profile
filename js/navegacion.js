@@ -1,26 +1,48 @@
-const ID_INICIO = "Home";
-const IDS_SECCIONES = ["Home", "About Me", "Projects", "Certificates", "Contact"];
+const CLAVE_SECCION = "data-seccion";
 
 function obtenerSecciones() {
-  return IDS_SECCIONES.map((id) => document.getElementById(id)).filter(Boolean);
+  return [...document.querySelectorAll(`main section[${CLAVE_SECCION}][id]`)];
 }
 
-export function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones(), margenAncla) {
+function crearEnlace(seccion) {
+  const enlace = document.createElement("a");
+  enlace.setAttribute("href", `#${seccion.id}`);
+  enlace.dataset.i18n = `secciones.${seccion.dataset.seccion}`;
+  return enlace;
+}
+
+export function construirNavegacion() {
+  const secciones = obtenerSecciones();
+
+  document.querySelectorAll("[data-navegacion]").forEach((nav) => {
+    nav.replaceChildren(...secciones.map(crearEnlace));
+  });
+
+  document.querySelectorAll("[data-navegacion-pie]").forEach((nav) => {
+    const enlaces = secciones
+      .filter((seccion) => seccion.hasAttribute("data-en-pie"))
+      .map(crearEnlace);
+    nav.append(...enlaces);
+  });
+}
+
+function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones(), margenAncla) {
   const { innerHeight: altoVentana, scrollY } = window;
   const altoPagina = document.documentElement.scrollHeight;
+  const seccionInicial = secciones[0]?.id ?? "";
 
   if (scrollY > 0 && scrollY + altoVentana >= altoPagina - 1) {
     const destino = secciones.find(({ id }) => `#${id}` === window.location.hash);
     const arriba = destino?.getBoundingClientRect().top;
     if (arriba >= altoCabecera && arriba < altoVentana) return destino.id;
-    return secciones.at(-1)?.id ?? ID_INICIO;
+    return secciones.at(-1)?.id ?? seccionInicial;
   }
 
   const primeraSeccion = secciones[0];
   const margen = margenAncla ?? (primeraSeccion ? parseFloat(getComputedStyle(primeraSeccion).scrollMarginTop) : 0);
   // El enlace activo sigue la posición de las anclas bajo la cabecera.
   const umbral = Math.max(altoCabecera, margen || 0) + 2;
-  return secciones.findLast((elemento) => elemento.getBoundingClientRect().top <= umbral)?.id ?? ID_INICIO;
+  return secciones.findLast((elemento) => elemento.getBoundingClientRect().top <= umbral)?.id ?? seccionInicial;
 }
 
 export function iniciarNavegacion() {
@@ -60,7 +82,7 @@ export function iniciarNavegacion() {
   const secciones = obtenerSecciones();
   const margenAncla = secciones[0] ? parseFloat(getComputedStyle(secciones[0]).scrollMarginTop) : 0;
   let fotograma;
-  let ultimaSeccion = ID_INICIO;
+  let ultimaSeccion = secciones[0]?.id ?? "";
 
   function marcarSeccionActiva(id) {
     enlaces.forEach((enlace) => {

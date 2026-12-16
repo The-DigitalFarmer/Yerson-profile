@@ -1,32 +1,34 @@
 export const TEXTOS = {
   en: {
     sitio: {
-      titulo: "Yerson - Profile",
+      titulo: "Yerson Cabrera",
       descripcion: "Yerson's portfolio: Python, APIs and tools to build new ideas.",
     },
-    saltarContenido: "Skip to content",
     cabecera: {
-      inicio: "DigitalFarmer, home",
+      inicio: "Renegado, home",
       navegacionPrincipal: "Main navigation",
       menu: "Navigation menu",
       navegacionMovil: "Mobile navigation",
       idioma: "Change language",
+      idiomas: { en: "EN", es: "ES" },
+      marca: "Renegado",
     },
     secciones: {
-      Home: "Home",
-      "About Me": "About Me",
-      Projects: "Projects",
-      Certificates: "Certificates",
-      Contact: "Contact",
+      inicio: "Home",
+      about: "About",
+      proyectos: "Projects",
+      certificados: "Certificates",
+      contacto: "Contact",
     },
     pie: {
-      inicio: "DigitalFarmer, home",
-      descripcion: "Python, APIs, and automation",
-      explorar: "Explore the portfolio",
+      descripcion: "PYTHON, APIS, and AUTOMATION",
       contacto: "Contact channels",
       tituloExplorar: "EXPLORE",
       tituloConectar: "LET’S CONNECT",
       volverArriba: "Back to top",
+      creditos: "Renegade Programmer",
+      derechos: "©",
+      github: "GitHub",
     },
     presentacion: {
       titulo: ["Self-Taught", " Backend", " Developer."],
@@ -38,12 +40,12 @@ export const TEXTOS = {
       retrato: "Gilfoyle with glasses, long hair and a plaid shirt.",
     },
     perfil: {
-      etiqueta: "ABOUT",
       titulo: "My profile",
       introduccion: "From problem to code: this is how I think, build, and keep learning.",
       explorar: "Explore the portfolio",
       verCertificados: "View certificates",
       tecnologias: "Technologies",
+      stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
       enfoques: [
         {
           etiqueta: "SOFTWARE DESIGN",
@@ -72,7 +74,6 @@ export const TEXTOS = {
       ],
     },
     proyectos: {
-      etiqueta: "PROJECTS",
       titulo: "Featured projects",
       verTodos: "View all",
       tarjetas: {
@@ -98,6 +99,7 @@ export const TEXTOS = {
     },
     certificados: {
       etiqueta: "CERTIFICATES",
+      institucion: "Platzi · 2026",
       credenciales: {
         "fundamentos-python": {
           nombre: "Python Fundamentals",
@@ -111,16 +113,16 @@ export const TEXTOS = {
     },
     contacto: {
       etiqueta: "CONTACT",
-      titulo: "Networking",
-      descripcion: "Do you have a project in mind or a challenge to solve? Let’s talk about how I can contribute from the backend",
+      titulo: "Establishing contacts",
       canales: {
-        gmail: { invitacion: "Write to me", accesible: "Email Yerson via Gmail" },
+        gmail: { nombre: "Gmail", invitacion: "Write to me", accesible: "Email Yerson via Gmail" },
         whatsapp: {
+          nombre: "WhatsApp",
           invitacion: "Let’s chat",
           accesible: "Chat with Yerson on WhatsApp",
           mensaje: "Hi Yerson, I saw your portfolio and I’d love to talk about an idea.",
         },
-        linkedin: { invitacion: "Let’s connect", accesible: "View Yerson’s LinkedIn profile" },
+        linkedin: { nombre: "LinkedIn", invitacion: "Let’s connect", accesible: "View Yerson’s LinkedIn profile" },
       },
     },
   },
@@ -129,29 +131,31 @@ export const TEXTOS = {
       titulo: "Yerson - Perfil",
       descripcion: "Portafolio de Yerson: Python, APIs y herramientas para construir nuevas ideas.",
     },
-    saltarContenido: "Ir al contenido",
     cabecera: {
-      inicio: "DigitalFarmer, inicio",
+      inicio: "Renegado, inicio",
       navegacionPrincipal: "Navegación principal",
       menu: "Menú de navegación",
       navegacionMovil: "Navegación móvil",
       idioma: "Cambiar idioma",
+      idiomas: { en: "EN", es: "ES" },
+      marca: "Renegado",
     },
     secciones: {
-      Home: "Inicio",
-      "About Me": "Sobre mí",
-      Projects: "Proyectos",
-      Certificates: "Certificados",
-      Contact: "Contacto",
+      inicio: "Inicio",
+      about: "Sobre mí",
+      proyectos: "Proyectos",
+      certificados: "Certificados",
+      contacto: "Contacto",
     },
     pie: {
-      inicio: "DigitalFarmer, inicio",
-      descripcion: "Python, APIs y automatización",
-      explorar: "Explorar el portafolio",
+      descripcion: "PYTHON, APIS Y AUTOMATIZACIÓN",
       contacto: "Canales de contacto",
       tituloExplorar: "EXPLORA",
       tituloConectar: "CONECTEMOS",
       volverArriba: "Volver arriba",
+      creditos: "Renegade Programmer",
+      derechos: "©",
+      github: "GitHub",
     },
     presentacion: {
       titulo: ["Desarrollador", " Backend", " Autodidacta."],
@@ -163,12 +167,12 @@ export const TEXTOS = {
       retrato: "Gilfoyle con gafas, cabello largo y camisa a cuadros.",
     },
     perfil: {
-      etiqueta: "SOBRE MÍ",
       titulo: "Mi perfil",
       introduccion: "Del problema al código: así pienso, construyo y sigo aprendiendo.",
       explorar: "Explorar el portafolio",
       verCertificados: "Ver certificados",
       tecnologias: "Tecnologías",
+      stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
       enfoques: [
         {
           etiqueta: "DISEÑO DE SOFTWARE",
@@ -197,7 +201,6 @@ export const TEXTOS = {
       ],
     },
     proyectos: {
-      etiqueta: "PROYECTOS",
       titulo: "Proyectos destacados",
       verTodos: "Ver todos",
       tarjetas: {
@@ -223,6 +226,7 @@ export const TEXTOS = {
     },
     certificados: {
       etiqueta: "CERTIFICADOS",
+      institucion: "Platzi · 2026",
       credenciales: {
         "fundamentos-python": {
           nombre: "Fundamentos de Python",
@@ -236,16 +240,16 @@ export const TEXTOS = {
     },
     contacto: {
       etiqueta: "CONTACTO",
-      titulo: "Networking",
-      descripcion: "¿Tienes un proyecto en mente o un reto por resolver? Hablemos de cómo puedo aportar desde el backend",
+      titulo: "Establecer contacto",
       canales: {
-        gmail: { invitacion: "Escríbeme", accesible: "Escribir a Yerson en Gmail" },
+        gmail: { nombre: "Gmail", invitacion: "Escríbeme", accesible: "Escribir a Yerson en Gmail" },
         whatsapp: {
+          nombre: "WhatsApp",
           invitacion: "Conversemos",
           accesible: "Conversar con Yerson en WhatsApp",
           mensaje: "Hola Yerson, vi tu portafolio y me gustaría conversar sobre una idea.",
         },
-        linkedin: { invitacion: "Conectemos", accesible: "Ver el perfil de Yerson en LinkedIn" },
+        linkedin: { nombre: "LinkedIn", invitacion: "Conectemos", accesible: "Ver el perfil de Yerson en LinkedIn" },
       },
     },
   },
