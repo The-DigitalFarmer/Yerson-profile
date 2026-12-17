@@ -10,6 +10,8 @@ export const TEXTOS = {
       menu: "Navigation menu",
       navegacionMovil: "Mobile navigation",
       idioma: "Change language",
+      temaClaro: "Switch to light mode",
+      temaOscuro: "Switch to dark mode",
       idiomas: { en: "EN", es: "ES" },
       marca: "Renegado",
     },
@@ -113,7 +115,7 @@ export const TEXTOS = {
     },
     contacto: {
       etiqueta: "CONTACT",
-      titulo: "Establishing contacts",
+      titulo: "Let's work together and build something great",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Write to me", accesible: "Email Yerson via Gmail" },
         whatsapp: {
@@ -137,6 +139,8 @@ export const TEXTOS = {
       menu: "Menú de navegación",
       navegacionMovil: "Navegación móvil",
       idioma: "Cambiar idioma",
+      temaClaro: "Cambiar a modo claro",
+      temaOscuro: "Cambiar a modo oscuro",
       idiomas: { en: "EN", es: "ES" },
       marca: "Renegado",
     },
@@ -240,7 +244,7 @@ export const TEXTOS = {
     },
     contacto: {
       etiqueta: "CONTACTO",
-      titulo: "Establecer contacto",
+      titulo: "Trabajemos juntos y construyamos algo grande",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Escríbeme", accesible: "Escribir a Yerson en Gmail" },
         whatsapp: {

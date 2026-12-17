@@ -1,5 +1,6 @@
-import { iniciarIdioma } from "./idioma.js";
-import { construirNavegacion, iniciarNavegacion } from "./navegacion.js";
+import { iniciarIdioma } from "./idioma.js?v=9";
+import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=9";
+import { iniciarTema } from "./tema.js?v=9";
 
 function actualizarAnio() {
   const anio = document.getElementById("anio-copyright");
@@ -11,4 +12,5 @@ window.addEventListener("pageshow", actualizarAnio);
 
 construirNavegacion();
 iniciarIdioma();
+iniciarTema();
 iniciarNavegacion();
