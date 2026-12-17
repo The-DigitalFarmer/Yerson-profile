@@ -1,9 +1,7 @@
-import { TEXTOS } from "./textos.js?v=37";
+import { TEXTOS } from "./textos.js?v=48";
 
-function obtenerTema(sistemaClaro) {
-  const tema = document.documentElement.dataset.tema;
-  if (tema === "claro" || tema === "oscuro") return tema;
-  return sistemaClaro.matches ? "claro" : "oscuro";
+function obtenerTema() {
+  return document.documentElement.dataset.tema === "claro" ? "claro" : "oscuro";
 }
 
 function actualizarBoton(boton, tema) {
@@ -17,28 +15,13 @@ export function iniciarTema() {
   const boton = document.querySelector("[data-control-tema]");
   if (!boton) return;
 
-  const sistemaClaro = window.matchMedia("(prefers-color-scheme: light)");
-
-  function aplicarTema(tema) {
-    document.documentElement.dataset.tema = tema;
-    actualizarBoton(boton, tema);
-  }
-
-  actualizarBoton(boton, obtenerTema(sistemaClaro));
+  actualizarBoton(boton, obtenerTema());
 
   boton.addEventListener("click", () => {
-    aplicarTema(obtenerTema(sistemaClaro) === "claro" ? "oscuro" : "claro");
+    const siguiente = obtenerTema() === "claro" ? "oscuro" : "claro";
+    document.documentElement.dataset.tema = siguiente;
+    actualizarBoton(boton, siguiente);
   });
 
-  const alCambiarSistema = () => {
-    delete document.documentElement.dataset.tema;
-    actualizarBoton(boton, obtenerTema(sistemaClaro));
-  };
-
-  if (sistemaClaro.addEventListener) sistemaClaro.addEventListener("change", alCambiarSistema);
-  else sistemaClaro.addListener(alCambiarSistema);
-
-  window.addEventListener("idioma-cambiado", () => {
-    actualizarBoton(boton, obtenerTema(sistemaClaro));
-  });
+  window.addEventListener("idioma-cambiado", () => actualizarBoton(boton, obtenerTema()));
 }

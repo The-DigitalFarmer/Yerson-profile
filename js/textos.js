@@ -17,6 +17,7 @@ export const TEXTOS = {
     },
     secciones: {
       inicio: "Home",
+      skills: "Skills",
       about: "About",
       proyectos: "Projects",
       contacto: "Contact",
@@ -32,16 +33,15 @@ export const TEXTOS = {
       github: "GitHub",
     },
     presentacion: {
-      titulo: ["Self-Taught", " Backend", " Developer."],
+      titulo: ["Self-Taught", " Backend", "Developer."],
       descripcion: "I design and implement logical architecture, APIs, and databases.",
       explorarProyectos: "Explore my projects",
       queRol: "What is my role?",
       marca: "yersonCabrera",
-      descubrirStack: "Discover my stack",
-      retrato: "Gilfoyle with glasses, long hair and a plaid shirt.",
+      descubrirSkills: "Discover my skills",
     },
-    heroPerfil: {
-      titulo: "My profile",
+    skills: {
+      titulo: "Skills",
       introduccion: "From problem to code: this is how I think, build, and keep learning.",
       explorar: "Explore the portfolio",
       verCertificados: "View certificates",
@@ -75,23 +75,8 @@ export const TEXTOS = {
       ],
     },
     perfil: {
-      titulo: "I'm Yerson Cabrera, an 18‑year‑old developer from Huánuco, Peru.",
+      titulo: "I'm Yerson Cabrera, an 18-year-old developer on the rise from Peru.",
       introduccion: "Through my self-taught study, I have completed parts of Harvard's CS50 course and thoroughly studied books such as Data Structures and Algorithms in Python, Pro Git, Think Python, and Fluent Python to build a working knowledge of programming principles, version control, and clean code practices. When I'm not programming, you'll probably find me training MMA, learning something new, or planning my next project.",
-      explorar: "Explore the portfolio",
-      columnas: [
-        {
-          titulo: "Backend, step by step",
-          descripcion: "I build REST APIs with Python and FastAPI. I care about clear endpoints, solid validation, and predictable responses, and I'm learning to keep business logic separate from the framework.",
-        },
-        {
-          titulo: "Learning by doing",
-          descripcion: "I combine Harvard's CS50 material with books like Fluent Python and practical projects. I prefer understanding the why behind each feature before using it.",
-        },
-        {
-          titulo: "Away from the screen",
-          descripcion: "I train MMA, which helps me stay focused and handle pressure. I also like testing new tools and automating small tasks that save time.",
-        },
-      ],
     },
     proyectos: {
       titulo: "Featured projects",
@@ -139,6 +124,7 @@ export const TEXTOS = {
     contacto: {
       etiqueta: "CONTACT",
       titulo: "Let's work together and build something great",
+      introduccion: "I'm open to backend or AI integration roles where there's a real problem to solve. If you're building something, write to me through any channel: I read everything and reply.",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Write to me", accesible: "Email Yerson via Gmail" },
         whatsapp: {
@@ -169,6 +155,7 @@ export const TEXTOS = {
     },
     secciones: {
       inicio: "Inicio",
+      skills: "Habilidades",
       about: "Sobre mí",
       proyectos: "Proyectos",
       contacto: "Contacto",
@@ -184,16 +171,15 @@ export const TEXTOS = {
       github: "GitHub",
     },
     presentacion: {
-      titulo: ["Desarrollador", " Backend", " Autodidacta."],
+      titulo: ["Desarrollador", " Backend", "Autodidacta."],
       descripcion: "Diseño e implemento arquitectura lógica, APIs y bases de datos.",
       explorarProyectos: "Explorar proyectos",
       queRol: "Cuál es mi rol?",
       marca: "yersonCabrera",
-      descubrirStack: "Descubre mi stack",
-      retrato: "Gilfoyle con gafas, cabello largo y camisa a cuadros.",
+      descubrirSkills: "Descubre mis habilidades",
     },
-    heroPerfil: {
-      titulo: "Mi perfil",
+    skills: {
+      titulo: "Habilidades",
       introduccion: "Del problema al código: así pienso, construyo y sigo aprendiendo.",
       explorar: "Explorar el portafolio",
       verCertificados: "Ver certificados",
@@ -227,23 +213,8 @@ export const TEXTOS = {
       ],
     },
     perfil: {
-      titulo: "Soy Yerson Cabrera, desarrollador de 18 años de Huánuco, Perú.",
+      titulo: "Soy Yerson Cabrera, desarrollador en crecimiento de 18 años de Perú.",
       introduccion: "A través de mi estudio autodidacta, he completado partes del curso CS50 de Harvard y estudié a fondo libros como Data Structures and Algorithms in Python, Pro Git, Think Python y Fluent Python para construir un conocimiento práctico de principios de programación, control de versiones y buenas prácticas de código limpio. Cuando no estoy programando, probablemente me encuentres entrenando MMA, aprendiendo algo nuevo o planeando mi siguiente proyecto.",
-      explorar: "Explorar el portafolio",
-      columnas: [
-        {
-          titulo: "Backend, paso a paso",
-          descripcion: "Construyo APIs REST con Python y FastAPI. Me importan los endpoints claros, la validación sólida y las respuestas predecibles; estoy aprendiendo a mantener la lógica de negocio separada del framework.",
-        },
-        {
-          titulo: "Aprender haciendo",
-          descripcion: "Combino el material de CS50 de Harvard con libros como Fluent Python y proyectos prácticos. Prefiero entender el porqué de cada característica antes de usarla.",
-        },
-        {
-          titulo: "Fuera de la pantalla",
-          descripcion: "Entreno MMA, algo que me ayuda a mantener el enfoque y manejar la presión. También me gusta probar herramientas nuevas y automatizar pequeñas tareas que ahorran tiempo.",
-        },
-      ],
     },
     proyectos: {
       titulo: "Proyectos destacados",
@@ -291,6 +262,7 @@ export const TEXTOS = {
     contacto: {
       etiqueta: "CONTACTO",
       titulo: "Trabajemos juntos y construyamos algo grande",
+      introduccion: "Estoy abierto a roles de backend o de integración de inteligencia artificial donde haya un problema real que resolver. Si estás construyendo algo, escríbeme por cualquiera de los canales: leo todo y respondo.",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Escríbeme", accesible: "Escribir a Yerson en Gmail" },
         whatsapp: {

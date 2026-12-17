@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Terminal prompt">
-  <rect width="64" height="64" rx="8" fill="#000"/>
-  <path d="M16 18 32 32 16 46" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M38 46h12" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="square"/>
-</svg>

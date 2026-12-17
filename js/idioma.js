@@ -1,4 +1,4 @@
-import { TEXTOS } from "./textos.js?v=37";
+import { TEXTOS } from "./textos.js?v=48";
 
 const IDIOMAS = ["en", "es"];
 const IDIOMA_PREDETERMINADO = "en";

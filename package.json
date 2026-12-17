@@ -4,7 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npx --yes serve .",
-    "test": "node --test"
+    "dev": "npx --yes serve ."
   }
 }
