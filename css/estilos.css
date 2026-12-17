@@ -140,13 +140,13 @@ h3 {
   content: ''; position: absolute; bottom: -1px; left: 50%; width: 100vw; translate: -50% 0;
   border-bottom: var(--borde); pointer-events: none;
 }
-.superficie-seccion:is(#About, .seccion-certificados, .seccion-contacto)::after {
+.superficie-seccion:is(#About, #Projects, .seccion-certificados, .seccion-contacto)::after {
   display: none;
 }
 .seccion {
   padding: clamp(48px, 5vw, 72px) var(--margen-seccion); border-inline: var(--borde);
 }
-#About {
+#About, #Projects {
   border-bottom: var(--borde);
 }
 .cabecera-seccion {
@@ -223,7 +223,7 @@ h3 {
 }
 .control-tema {
   display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center;
-  width: 30px; height: 27px; padding: 0; border: var(--borde);
+  width: 30px; height: 27px; padding: 0; border: var(--borde); background: none;
   color: var(--gris-claro); cursor: pointer;
 }
 .control-tema:hover {
@@ -317,12 +317,17 @@ h3 {
 
 /* Presentación (Home) */
 .presentacion {
-  position: relative; isolation: isolate; overflow: clip; display: grid; align-items: center;
-  min-height: calc(105svh - var(--alto-cabecera) - var(--espacio-siguiente-seccion));
-  scroll-margin-top: var(--margen-ancla); border-bottom: var(--borde);
+  position: relative; isolation: isolate; overflow: clip;
+  border-bottom: var(--borde);
+  scroll-margin-top: var(--margen-ancla);
 }
 .distribucion-presentacion {
-  display: flex; flex-direction: column-reverse;
+  display: flex; flex-direction: column-reverse; justify-content: center;
+  min-height: calc(105svh - var(--alto-cabecera) - var(--espacio-siguiente-seccion));
+}
+.hero-about {
+  padding-block: clamp(40px, 5vw, 64px);
+  scroll-margin-top: var(--margen-ancla);
 }
 .texto-presentacion {
   position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center;
@@ -369,8 +374,8 @@ h3 {
 /* Habilidades (stack) */
 .fila-stack {
   display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%;
-  margin-top: clamp(24px, 3vw, 36px); padding: 0; list-style: none;
-  border: 1px solid var(--marron);
+  grid-column: 1 / -1; margin: 0; padding: 0; list-style: none;
+  border: 1px solid var(--marron); border-top: 0;
 }
 .cuadro-stack {
   display: flex; align-items: center; justify-content: center; aspect-ratio: 5 / 4; min-width: 0;
@@ -387,6 +392,13 @@ h3 {
 }
 
 /* Perfil (About) */
+.contenido-about {
+  display: flex; flex-direction: column;
+}
+.introduccion-about {
+  max-width: 820px; margin: clamp(24px, 3vw, 36px) 0 clamp(44px, 5.5vw, 72px); color: var(--gris);
+  font-size: clamp(1rem, 1.5vw, 1.25rem); line-height: 1.55; letter-spacing: -.02em;
+}
 .cuadricula-enfoques {
   display: grid; grid-template-columns: .9fr 1fr 1fr;
 }
@@ -414,17 +426,29 @@ h3 {
   margin: 0 0 40px; color: var(--gris);
 }
 .tarjeta-enfoque {
-  position: relative; isolation: isolate; display: flex; flex-direction: column;
+  position: relative; isolation: isolate;
 }
 .tarjeta-enfoque h3 {
   margin: 0 0 20px; color: var(--blanco); letter-spacing: -.5px; text-wrap: balance;
 }
 .descripcion-enfoque {
-  margin: 0 0 32px; color: var(--gris);
+  display: inline; margin: 0; color: var(--gris);
 }
 .etiquetas-enfoque {
-  display: flex; flex-wrap: wrap; gap: 8px 14px; margin: auto 0 0; padding: 0; list-style: none;
+  display: inline; margin: 0; padding: 0; list-style: none;
   color: var(--gris-claro); font: 11px/1.7 var(--fuente-mono);
+}
+.etiquetas-enfoque li {
+  display: inline;
+}
+.etiquetas-enfoque li + li::before {
+  content: ", ";
+}
+.etiquetas-enfoque::before {
+  content: "(";
+}
+.etiquetas-enfoque::after {
+  content: ")";
 }
 .enlaces-enfoques {
   background: var(--blanco);
@@ -479,7 +503,7 @@ h3 {
   color: var(--naranja);
 }
 .cuadricula-certificados {
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0;
   list-style: none; border: var(--borde);
 }
 .tarjeta-certificado {
@@ -530,7 +554,8 @@ h3 {
 .texto-contacto {
   min-width: 0; text-align: center;
 }
-.texto-contacto h2 {
+.texto-contacto h2,
+#About h2 {
   margin: 0; color: var(--blanco); font-family: var(--fuente-base);
   font-size: clamp(28px, 3vw, 40px); font-weight: 600; letter-spacing: -.04em; line-height: 1.02;
   text-wrap: balance;
@@ -653,11 +678,8 @@ h3 {
   }
 }
 @media (max-width: 760px) {
-  .presentacion {
-    min-height: auto;
-  }
   .distribucion-presentacion {
-    flex-direction: column; padding-block: 44px 28px;
+    flex-direction: column; justify-content: flex-start; min-height: auto; padding-block: 44px 28px;
   }
   .texto-presentacion {
     width: min(100%, 470px); margin-inline: auto; text-align: center;

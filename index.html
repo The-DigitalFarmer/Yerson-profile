@@ -11,7 +11,7 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" sizes="32x32">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
   <link rel="preload" as="image" href="/assets/svg/gilfoyle.svg" fetchpriority="high">
-  <link rel="stylesheet" href="css/estilos.css?v=9">
+  <link rel="stylesheet" href="css/estilos.css?v=37">
   <script>
     (function () {
       try {
@@ -55,7 +55,7 @@
   </header>
 
   <main>
-    <section id="Home" class="presentacion" data-seccion="inicio" aria-labelledby="hero-title">
+    <section id="Home" class="presentacion" data-seccion="inicio" data-en-pie aria-labelledby="hero-title">
       <div class="contenedor distribucion-presentacion">
         <div class="texto-presentacion">
           <h1 id="hero-title">
@@ -68,7 +68,7 @@
           </div>
           <div class="deririgir-presentacion">
             <a class="explorar-enlaces" data-i18n="presentacion.marca"></a>
-            <a class="explorar-enlaces explorar-habilidades" href="#About" data-i18n="presentacion.descubrirStack"></a>
+            <a class="explorar-enlaces explorar-habilidades" href="#Stack" data-i18n="presentacion.descubrirStack"></a>
           </div>
         </div>
         <div class="zona-perfil">
@@ -84,89 +84,134 @@
           >
         </div>
       </div>
+      <div class="contenedor hero-about" id="Stack">
+          <div class="cuadricula-enfoques">
+            <header class="introduccion-enfoques">
+              <div>
+                <h2 id="enfoques-title"><span data-i18n="heroPerfil.titulo"></span></h2>
+                <p class="texto-introduccion-enfoques" data-i18n="heroPerfil.introduccion"></p>
+              </div>
+              <nav class="enlaces-enfoques" data-i18n-aria-label="heroPerfil.explorar">
+                <a href="#About" data-i18n="heroPerfil.verCertificados"></a>
+              </nav>
+            </header>
+
+            <article class="tarjeta tarjeta-enfoque">
+              <p class="etiqueta-enfoque" data-i18n="heroPerfil.enfoques.0.etiqueta"></p>
+              <h3 data-i18n="heroPerfil.enfoques.0.titulo"></h3>
+              <p class="descripcion-enfoque" data-i18n="heroPerfil.enfoques.0.descripcion"></p>
+              <ul class="etiquetas-enfoque" data-i18n-aria-label="heroPerfil.enfoques.0.titulo">
+                <li data-i18n="heroPerfil.enfoques.0.etiquetas.0"></li>
+                <li data-i18n="heroPerfil.enfoques.0.etiquetas.1"></li>
+                <li data-i18n="heroPerfil.enfoques.0.etiquetas.2"></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta tarjeta-enfoque">
+              <p class="etiqueta-enfoque" data-i18n="heroPerfil.enfoques.1.etiqueta"></p>
+              <h3 data-i18n="heroPerfil.enfoques.1.titulo"></h3>
+              <p class="descripcion-enfoque" data-i18n="heroPerfil.enfoques.1.descripcion"></p>
+              <ul class="etiquetas-enfoque" data-i18n-aria-label="heroPerfil.enfoques.1.titulo">
+                <li data-i18n="heroPerfil.enfoques.1.etiquetas.0"></li>
+                <li data-i18n="heroPerfil.enfoques.1.etiquetas.1"></li>
+                <li data-i18n="heroPerfil.enfoques.1.etiquetas.2"></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta tarjeta-enfoque">
+              <p class="etiqueta-enfoque" data-i18n="heroPerfil.enfoques.2.etiqueta"></p>
+              <h3 data-i18n="heroPerfil.enfoques.2.titulo"></h3>
+              <p class="descripcion-enfoque" data-i18n="heroPerfil.enfoques.2.descripcion"></p>
+              <ul class="etiquetas-enfoque" data-i18n-aria-label="heroPerfil.enfoques.2.titulo">
+                <li data-i18n="heroPerfil.enfoques.2.etiquetas.0"></li>
+                <li data-i18n="heroPerfil.enfoques.2.etiquetas.1"></li>
+                <li data-i18n="heroPerfil.enfoques.2.etiquetas.2"></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta tarjeta-enfoque">
+              <p class="etiqueta-enfoque" data-i18n="heroPerfil.enfoques.3.etiqueta"></p>
+              <h3 data-i18n="heroPerfil.enfoques.3.titulo"></h3>
+              <p class="descripcion-enfoque" data-i18n="heroPerfil.enfoques.3.descripcion"></p>
+              <ul class="etiquetas-enfoque" data-i18n-aria-label="heroPerfil.enfoques.3.titulo">
+                <li data-i18n="heroPerfil.enfoques.3.etiquetas.0"></li>
+                <li data-i18n="heroPerfil.enfoques.3.etiquetas.1"></li>
+                <li data-i18n="heroPerfil.enfoques.3.etiquetas.2"></li>
+              </ul>
+            </article>
+          </div>
+          <ul class="fila-stack" data-i18n-aria-label="heroPerfil.tecnologias">
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.0">
+            </li>
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.1">
+            </li>
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.2">
+            </li>
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.3">
+            </li>
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.4">
+            </li>
+            <li class="cuadro-stack">
+              <img class="logo-herramienta" src="assets/stack-svg/openai.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="heroPerfil.stack.5">
+            </li>
+          </ul>
+
+      </div>
     </section>
 
     <div class="contenedor">
+
       <section class="seccion superficie-seccion" id="About" data-seccion="about" data-en-pie aria-labelledby="about-title">
-        <div class="cuadricula-enfoques">
-          <header class="introduccion-enfoques">
-            <div>
-              <h2 id="about-title"><span data-i18n="perfil.titulo"></span></h2>
-              <p class="texto-introduccion-enfoques" data-i18n="perfil.introduccion"></p>
-            </div>
-            <nav class="enlaces-enfoques" data-i18n-aria-label="perfil.explorar">
-              <a href="#Certificates" data-i18n="perfil.verCertificados"></a>
-            </nav>
-          </header>
-
-          <article class="tarjeta tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.0.etiqueta"></p>
-            <h3 data-i18n="perfil.enfoques.0.titulo"></h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.0.descripcion"></p>
-            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.0.titulo">
-              <li data-i18n="perfil.enfoques.0.etiquetas.0"></li>
-              <li data-i18n="perfil.enfoques.0.etiquetas.1"></li>
-              <li data-i18n="perfil.enfoques.0.etiquetas.2"></li>
-            </ul>
-          </article>
-
-          <article class="tarjeta tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.1.etiqueta"></p>
-            <h3 data-i18n="perfil.enfoques.1.titulo"></h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.1.descripcion"></p>
-            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.1.titulo">
-              <li data-i18n="perfil.enfoques.1.etiquetas.0"></li>
-              <li data-i18n="perfil.enfoques.1.etiquetas.1"></li>
-              <li data-i18n="perfil.enfoques.1.etiquetas.2"></li>
-            </ul>
-          </article>
-
-          <article class="tarjeta tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.2.etiqueta"></p>
-            <h3 data-i18n="perfil.enfoques.2.titulo"></h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.2.descripcion"></p>
-            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.2.titulo">
-              <li data-i18n="perfil.enfoques.2.etiquetas.0"></li>
-              <li data-i18n="perfil.enfoques.2.etiquetas.1"></li>
-              <li data-i18n="perfil.enfoques.2.etiquetas.2"></li>
-            </ul>
-          </article>
-
-          <article class="tarjeta tarjeta-enfoque">
-            <p class="etiqueta-enfoque" data-i18n="perfil.enfoques.3.etiqueta"></p>
-            <h3 data-i18n="perfil.enfoques.3.titulo"></h3>
-            <p class="descripcion-enfoque" data-i18n="perfil.enfoques.3.descripcion"></p>
-            <ul class="etiquetas-enfoque" data-i18n-aria-label="perfil.enfoques.3.titulo">
-              <li data-i18n="perfil.enfoques.3.etiquetas.0"></li>
-              <li data-i18n="perfil.enfoques.3.etiquetas.1"></li>
-              <li data-i18n="perfil.enfoques.3.etiquetas.2"></li>
-            </ul>
-          </article>
+        <div class="contenido-about">
+          <h2 id="about-title" data-i18n="perfil.titulo"></h2>
+          <p class="introduccion-about" data-i18n="perfil.introduccion"></p>
+          <div class="seccion-certificados">
+          <p class="etiqueta-seccion" id="titulo-certificados" data-i18n="certificados.etiqueta"></p>
+          <ul class="cuadricula-certificados">
+            <li class="tarjeta tarjeta-certificado">
+              <a class="enlace-certificado" href="https://platzi.com/p/cabreralandayersondimer/curso/11059-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.git-github.accion">
+                <span class="cabecera-certificado">
+                  <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
+                  <span class="flecha-certificado" aria-hidden="true">↗</span>
+                </span>
+                <span class="pie-certificado">
+                  <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
+                  <span class="nombre-certificado" data-i18n="certificados.credenciales.git-github.nombre"></span>
+                </span>
+              </a>
+            </li>
+            <li class="tarjeta tarjeta-certificado">
+              <a class="enlace-certificado" href="https://platzi.com/p/cabreralandayersondimer/curso/11997-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-ingenieria-software.accion">
+                <span class="cabecera-certificado">
+                  <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
+                  <span class="flecha-certificado" aria-hidden="true">↗</span>
+                </span>
+                <span class="pie-certificado">
+                  <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
+                  <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-ingenieria-software.nombre"></span>
+                </span>
+              </a>
+            </li>
+            <li class="tarjeta tarjeta-certificado">
+              <a class="enlace-certificado" href="https://certificates.cs50.io/2e89f257-7cda-4bb6-b111-6081fd9569c0.png" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.cs50p.accion">
+                <span class="cabecera-certificado">
+                  <img class="icono-certificado" src="assets/svg/harvard.svg" alt="" width="27" height="32" loading="lazy" decoding="async">
+                  <span class="flecha-certificado" aria-hidden="true">↗</span>
+                </span>
+                <span class="pie-certificado">
+                  <span class="etiqueta-certificado" data-i18n="certificados.institucion-cs50"></span>
+                  <span class="nombre-certificado" data-i18n="certificados.credenciales.cs50p.nombre"></span>
+                </span>
+              </a>
+            </li>
+          </ul>
+          </div>
         </div>
-
-        <ul class="fila-stack" data-i18n-aria-label="perfil.tecnologias">
-          <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.0">
-          </li>
-          <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.1">
-          </li>
-          <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.2">
-          </li>
-          <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.3">
-          </li>
-          <li class="cuadro-stack">
-            <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="perfil.stack.4">
-          </li>
-          <li class="cuadro-stack">
-            <svg class="logo-herramienta" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" width="40" height="40" aria-hidden="true">
-              <title>OpenAI (ChatGPT)</title>
-              <path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" />
-            </svg>
-          </li>
-        </ul>
       </section>
 
       <section class="seccion seccion-proyectos superficie-seccion" id="Projects" data-seccion="proyectos" data-en-pie aria-labelledby="projects-title">
@@ -210,37 +255,8 @@
         </div>
       </section>
 
-      <section class="seccion seccion-certificados superficie-seccion" id="Certificates" data-seccion="certificados" data-en-pie aria-labelledby="titulo-certificados">
-        <p class="etiqueta-seccion" id="titulo-certificados" data-i18n="certificados.etiqueta"></p>
-        <ul class="cuadricula-certificados">
-          <li class="tarjeta tarjeta-certificado">
-            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/12286-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-python.accion">
-              <span class="cabecera-certificado">
-                <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
-                <span class="flecha-certificado" aria-hidden="true">↗</span>
-              </span>
-              <span class="pie-certificado">
-                <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
-                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-python.nombre"></span>
-              </span>
-            </a>
-          </li>
-          <li class="tarjeta tarjeta-certificado">
-            <a class="enlace-certificado" href="https://platzi.com/cabreralandayersondimer/curso/11997-course/diploma-og/og.jpeg" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-ingenieria-software.accion">
-              <span class="cabecera-certificado">
-                <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
-                <span class="flecha-certificado" aria-hidden="true">↗</span>
-              </span>
-              <span class="pie-certificado">
-                <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
-                <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-ingenieria-software.nombre"></span>
-              </span>
-            </a>
-          </li>
-        </ul>
-      </section>
 
-      <section class="seccion seccion-contacto superficie-seccion" id="Contact" data-seccion="contacto" aria-labelledby="contact-title">
+      <section class="seccion seccion-contacto superficie-seccion" id="Contact" data-seccion="contacto" data-en-pie aria-labelledby="contact-title">
         <div class="distribucion-contacto">
           <div class="texto-contacto">
             <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo"></h2>
@@ -286,7 +302,7 @@
             <h3 data-i18n="pie.descripcion"></h3>
           </a>
         </div>
-        <nav class="columna-pie" data-i18n-aria-label="perfil.explorar" data-navegacion-pie>
+        <nav class="columna-pie" data-i18n-aria-label="heroPerfil.explorar" data-navegacion-pie>
           <h3 data-i18n="pie.tituloExplorar"></h3>
         </nav>
         <nav class="columna-pie" data-i18n-aria-label="pie.contacto">
@@ -308,6 +324,6 @@
     </div>
   </footer>
 
-  <script type="module" src="js/main.js?v=9"></script>
+  <script type="module" src="js/main.js?v=37"></script>
 </body>
 </html>

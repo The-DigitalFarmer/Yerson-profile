@@ -1,4 +1,4 @@
-import { TEXTOS } from "./textos.js?v=9";
+import { TEXTOS } from "./textos.js?v=37";
 
 function obtenerTema(sistemaClaro) {
   const tema = document.documentElement.dataset.tema;
