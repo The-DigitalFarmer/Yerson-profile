@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0b0c">
+  <meta name="theme-color" content="#0a0a0a">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="">
   <title></title>
-  <link rel="icon" type="image/svg+xml" href="/assets/svg/marca.svg?v=3" sizes="any">
-  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=7" sizes="32x32">
-  <link rel="stylesheet" href="css/estilos.css?v=49">
+  <link rel="icon" type="image/svg+xml" href="/assets/svg/oso-polar.svg?v=1" sizes="any">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=8" sizes="32x32">
+  <link rel="stylesheet" href="css/estilos.css?v=86">
   <script>
     (function () {
       try {
@@ -20,10 +20,11 @@
   </script>
 </head>
 <body>
+  <div class="page-frame">
   <header class="cabecera">
     <div class="contenido-cabecera">
       <a class="marca" href="#Home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
-        <img src="/assets/svg/marca.svg" alt="" width="20" height="20" loading="lazy" decoding="async">
+        <img src="/assets/svg/oso-polar.svg" alt="" width="20" height="20" loading="lazy" decoding="async">
         <span data-i18n="cabecera.marca"></span>
       </a>
       <div class="controles-cabecera">
@@ -54,84 +55,85 @@
 
   <main>
     <section id="Home" class="presentacion" data-seccion="inicio" data-en-pie aria-labelledby="hero-title">
-      <div class="contenedor distribucion-presentacion">
+      <div class="portada-hero">
         <div class="marca-agua-hero" aria-hidden="true">
           <img src="assets/svg/gilfoyle.svg" alt="" width="600" height="820" loading="lazy" decoding="async">
         </div>
-        <div class="texto-presentacion">
-          <h1 id="hero-title">
-            <span><span data-i18n="presentacion.titulo.0"></span><span class="rol-backend" data-i18n="presentacion.titulo.1"></span></span><span data-i18n="presentacion.titulo.2"></span>
-          </h1>
-          <p class="descripcion-presentacion" data-i18n="presentacion.descripcion"></p>
-          <div class="acciones-presentacion">
-            <a class="boton boton-principal" href="#Projects"><span data-i18n="presentacion.explorarProyectos"></span></a>
-            <a class="boton boton-secundario" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" data-i18n="presentacion.queRol"></a>
+      </div>
+      <div class="perfil-presentacion">
+        <div class="perfil-hero">
+          <img class="avatar-hero" src="assets/avatar-yerson.jpg" alt="Yerson Cabrera" width="460" height="460" loading="eager" decoding="async">
+          <div class="detalles-perfil">
+            <div class="nombre-hero">
+              <h1 id="hero-title">Yerson Cabrera</h1>
+              <span data-i18n="presentacion.perfil.pronombres"></span>
+            </div>
+            <p class="rol-hero" data-i18n="presentacion.perfil.rol"></p>
+            <p class="ubicacion-hero">
+              <svg class="icono-ubicacion" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span data-i18n="presentacion.perfil.ubicacion"></span>
+            </p>
+            <div class="meta-hero">
+              <span class="disponible-hero" data-i18n="presentacion.perfil.disponibilidad"></span>
+              <span class="edad-hero" data-i18n="presentacion.perfil.edad"></span>
+            </div>
           </div>
-          <div class="deririgir-presentacion">
-            <a class="explorar-enlaces" data-i18n="presentacion.marca"></a>
-            <a class="explorar-enlaces explorar-habilidades" href="#Skills" data-i18n="presentacion.descubrirSkills"></a>
-          </div>
+        </div>
+        <div class="descripcion-presentacion">
+          <p data-i18n="presentacion.descripcion.0"></p>
+          <p data-i18n="presentacion.descripcion.1"></p>
+          <p data-i18n="presentacion.descripcion.2"></p>
+          <p data-i18n="presentacion.descripcion.3"></p>
         </div>
       </div>
     </section>
 
-    <section id="Skills" class="seccion seccion-skills" data-seccion="skills" data-en-pie aria-labelledby="skills-title">
-      <div class="contenedor">
-          <div class="cuadricula-enfoques">
-            <header class="introduccion-enfoques">
-              <div>
-                <h2 id="skills-title"><span data-i18n="skills.titulo"></span></h2>
-                <p class="texto-introduccion-enfoques" data-i18n="skills.introduccion"></p>
-              </div>
-              <nav class="enlaces-enfoques" data-i18n-aria-label="skills.explorar">
-                <a href="#About" data-i18n="skills.verCertificados"></a>
-              </nav>
-            </header>
+    <div class="contenedor">
+      <section class="seccion seccion-proyectos" id="Projects" data-seccion="proyectos" data-en-pie aria-labelledby="projects-title">
+        <div class="cabecera-seccion">
+          <h2 class="titulo-contenido" id="projects-title" data-i18n="proyectos.titulo"></h2>
+          <a class="todos-los-proyectos" href="https://github.com/The-DigitalFarmer?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="proyectos.verTodos"></span> <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="cuadricula-proyectos">
+          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="harvest-api-title">
+            <div class="imagen-proyecto">
+              <img src="assets/webp/harvest-api-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.harvest.alt">
+            </div>
+            <div class="texto-proyecto">
+              <h3 id="harvest-api-title"><span data-i18n="proyectos.tarjetas.harvest.nombre"></span><span class="flecha-proyecto" aria-hidden="true">↗</span></h3>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.harvest.tipo"></p>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.harvest.descripcion"></p>
+            </div>
+          </a>
 
-            <article class="tarjeta-enfoque">
-              <p class="etiqueta-enfoque" data-i18n="skills.enfoques.0.etiqueta"></p>
-              <h3 data-i18n="skills.enfoques.0.titulo"></h3>
-              <p class="descripcion-enfoque" data-i18n="skills.enfoques.0.descripcion"></p>
-              <ul class="etiquetas-enfoque" data-i18n-aria-label="skills.enfoques.0.titulo">
-                <li data-i18n="skills.enfoques.0.etiquetas.0"></li>
-                <li data-i18n="skills.enfoques.0.etiquetas.1"></li>
-                <li data-i18n="skills.enfoques.0.etiquetas.2"></li>
-              </ul>
-            </article>
+          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="flowforge-title">
+            <div class="imagen-proyecto">
+              <img src="assets/webp/flowforge-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.flowforge.alt">
+            </div>
+            <div class="texto-proyecto">
+              <h3 id="flowforge-title"><span data-i18n="proyectos.tarjetas.flowforge.nombre"></span><span class="flecha-proyecto" aria-hidden="true">↗</span></h3>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.flowforge.tipo"></p>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.flowforge.descripcion"></p>
+            </div>
+          </a>
 
-            <article class="tarjeta-enfoque">
-              <p class="etiqueta-enfoque" data-i18n="skills.enfoques.1.etiqueta"></p>
-              <h3 data-i18n="skills.enfoques.1.titulo"></h3>
-              <p class="descripcion-enfoque" data-i18n="skills.enfoques.1.descripcion"></p>
-              <ul class="etiquetas-enfoque" data-i18n-aria-label="skills.enfoques.1.titulo">
-                <li data-i18n="skills.enfoques.1.etiquetas.0"></li>
-                <li data-i18n="skills.enfoques.1.etiquetas.1"></li>
-                <li data-i18n="skills.enfoques.1.etiquetas.2"></li>
-              </ul>
-            </article>
+          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer/PyLearnAI" target="_blank" rel="noopener noreferrer" aria-labelledby="pylearnai-title">
+            <div class="imagen-proyecto">
+              <img src="assets/webp/pylearnai-python-terminal-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.pylearnai.alt">
+            </div>
+            <div class="texto-proyecto">
+              <h3 id="pylearnai-title"><span data-i18n="proyectos.tarjetas.pylearnai.nombre"></span><span class="flecha-proyecto" aria-hidden="true">↗</span></h3>
+              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.pylearnai.tipo"></p>
+              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.pylearnai.descripcion"></p>
+            </div>
+          </a>
+        </div>
 
-            <article class="tarjeta-enfoque">
-              <p class="etiqueta-enfoque" data-i18n="skills.enfoques.2.etiqueta"></p>
-              <h3 data-i18n="skills.enfoques.2.titulo"></h3>
-              <p class="descripcion-enfoque" data-i18n="skills.enfoques.2.descripcion"></p>
-              <ul class="etiquetas-enfoque" data-i18n-aria-label="skills.enfoques.2.titulo">
-                <li data-i18n="skills.enfoques.2.etiquetas.0"></li>
-                <li data-i18n="skills.enfoques.2.etiquetas.1"></li>
-                <li data-i18n="skills.enfoques.2.etiquetas.2"></li>
-              </ul>
-            </article>
-
-            <article class="tarjeta-enfoque">
-              <p class="etiqueta-enfoque" data-i18n="skills.enfoques.3.etiqueta"></p>
-              <h3 data-i18n="skills.enfoques.3.titulo"></h3>
-              <p class="descripcion-enfoque" data-i18n="skills.enfoques.3.descripcion"></p>
-              <ul class="etiquetas-enfoque" data-i18n-aria-label="skills.enfoques.3.titulo">
-                <li data-i18n="skills.enfoques.3.etiquetas.0"></li>
-                <li data-i18n="skills.enfoques.3.etiquetas.1"></li>
-                <li data-i18n="skills.enfoques.3.etiquetas.2"></li>
-              </ul>
-            </article>
-          </div>
+        <div class="bloque-herramientas">
+          <header class="introduccion-enfoques">
+            <h2 id="herramientas-title" data-i18n="skills.titulo"></h2>
+            <p class="texto-introduccion-enfoques" data-i18n="skills.introduccion"></p>
+          </header>
           <ul class="fila-stack" data-i18n-aria-label="skills.tecnologias">
             <li class="cuadro-stack">
               <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.0">
@@ -152,9 +154,9 @@
               <img class="logo-herramienta" src="assets/stack-svg/openai.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.5">
             </li>
           </ul>
-
-      </div>
-    </section>
+        </div>
+      </section>
+    </div>
 
     <div class="contenedor">
 
@@ -162,100 +164,56 @@
         <div>
           <h2 id="about-title" data-i18n="perfil.titulo"></h2>
           <p class="introduccion-about" data-i18n="perfil.introduccion"></p>
-          <div>
-          <p class="etiqueta-seccion" data-i18n="certificados.etiqueta"></p>
-          <ul class="cuadricula-certificados">
-            <li class="tarjeta-certificado">
-              <a class="enlace-certificado" href="https://platzi.com/p/cabreralandayersondimer/curso/11059-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.git-github.accion">
-                <span class="cabecera-certificado">
-                  <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
-                  <span class="flecha-certificado" aria-hidden="true">↗</span>
-                </span>
-                <span class="pie-certificado">
-                  <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
-                  <span class="nombre-certificado" data-i18n="certificados.credenciales.git-github.nombre"></span>
-                </span>
-              </a>
-            </li>
-            <li class="tarjeta-certificado">
-              <a class="enlace-certificado" href="https://platzi.com/p/cabreralandayersondimer/curso/11997-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.fundamentos-ingenieria-software.accion">
-                <span class="cabecera-certificado">
-                  <img class="icono-certificado" src="assets/svg/platzi.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
-                  <span class="flecha-certificado" aria-hidden="true">↗</span>
-                </span>
-                <span class="pie-certificado">
-                  <span class="etiqueta-certificado" data-i18n="certificados.institucion"></span>
-                  <span class="nombre-certificado" data-i18n="certificados.credenciales.fundamentos-ingenieria-software.nombre"></span>
-                </span>
-              </a>
-            </li>
-            <li class="tarjeta-certificado">
-              <a class="enlace-certificado" href="https://certificates.cs50.io/2e89f257-7cda-4bb6-b111-6081fd9569c0.png" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificados.credenciales.cs50p.accion">
-                <span class="cabecera-certificado">
-                  <img class="icono-certificado" src="assets/svg/harvard.svg" alt="" width="27" height="32" loading="lazy" decoding="async">
-                  <span class="flecha-certificado" aria-hidden="true">↗</span>
-                </span>
-                <span class="pie-certificado">
-                  <span class="etiqueta-certificado" data-i18n="certificados.institucion-cs50"></span>
-                  <span class="nombre-certificado" data-i18n="certificados.credenciales.cs50p.nombre"></span>
-                </span>
-              </a>
-            </li>
-          </ul>
+        </div>
+
+        <div class="bloque-educacion" id="Education" aria-labelledby="education-title">
+          <div class="cabecera-seccion">
+            <h3 class="titulo-contenido" id="education-title" data-i18n="educacion.titulo"></h3>
+          </div>
+          <div class="lista-educacion">
+            <a class="fila-educacion" href="https://certificates.cs50.io/2e89f257-7cda-4bb6-b111-6081fd9569c0.png" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="educacion.entradas.harvard.accion">
+              <span class="logotipo-educacion logotipo-educacion--harvard" aria-hidden="true">
+                <img src="assets/svg/harvard.svg" alt="" width="20" height="24" loading="lazy" decoding="async">
+              </span>
+              <div class="detalle-educacion">
+                <h3 data-i18n="educacion.entradas.harvard.institucion"></h3>
+                <p data-i18n="educacion.entradas.harvard.programa"></p>
+              </div>
+              <p class="fecha-educacion" data-i18n="educacion.entradas.harvard.fecha"></p>
+            </a>
+
+            <a class="fila-educacion" href="https://platzi.com/p/cabreralandayersondimer/curso/11997-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="educacion.entradas.fundamentos-ingenieria-software.accion">
+              <span class="logotipo-educacion" aria-hidden="true">
+                <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
+              </span>
+              <div class="detalle-educacion">
+                <h3 data-i18n="educacion.entradas.fundamentos-ingenieria-software.institucion"></h3>
+                <p data-i18n="educacion.entradas.fundamentos-ingenieria-software.programa"></p>
+              </div>
+              <p class="fecha-educacion" data-i18n="educacion.entradas.fundamentos-ingenieria-software.fecha"></p>
+            </a>
+
+            <a class="fila-educacion" href="https://platzi.com/p/cabreralandayersondimer/curso/11059-course/diploma/detalle/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="educacion.entradas.git-github.accion">
+              <span class="logotipo-educacion" aria-hidden="true">
+                <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
+              </span>
+              <div class="detalle-educacion">
+                <h3 data-i18n="educacion.entradas.git-github.institucion"></h3>
+                <p data-i18n="educacion.entradas.git-github.programa"></p>
+              </div>
+              <p class="fecha-educacion" data-i18n="educacion.entradas.git-github.fecha"></p>
+            </a>
           </div>
         </div>
       </section>
 
-      <section class="seccion" id="Projects" data-seccion="proyectos" data-en-pie aria-labelledby="projects-title">
-        <div class="cabecera-seccion">
-          <h2 class="titulo-contenido" id="projects-title" data-i18n="proyectos.titulo"></h2>
-          <a class="todos-los-proyectos" href="https://github.com/The-DigitalFarmer?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="proyectos.verTodos"></span> <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="cuadricula-proyectos">
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="harvest-api-title">
-            <div class="imagen-proyecto">
-              <img src="assets/webp/harvest-api-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.harvest.alt">
-            </div>
-            <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.harvest.tipo"></p>
-              <h3 id="harvest-api-title" data-i18n="proyectos.tarjetas.harvest.nombre"></h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.harvest.descripcion"></p>
-            </div>
-          </a>
-
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" aria-labelledby="flowforge-title">
-            <div class="imagen-proyecto">
-              <img src="assets/webp/flowforge-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.flowforge.alt">
-            </div>
-            <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.flowforge.tipo"></p>
-              <h3 id="flowforge-title" data-i18n="proyectos.tarjetas.flowforge.nombre"></h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.flowforge.descripcion"></p>
-            </div>
-          </a>
-
-          <a class="tarjeta-proyecto" href="https://github.com/The-DigitalFarmer/PyLearnAI" target="_blank" rel="noopener noreferrer" aria-labelledby="pylearnai-title">
-            <div class="imagen-proyecto">
-              <img src="assets/webp/pylearnai-python-terminal-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.pylearnai.alt">
-            </div>
-            <div class="texto-proyecto">
-              <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.pylearnai.tipo"></p>
-              <h3 id="pylearnai-title" data-i18n="proyectos.tarjetas.pylearnai.nombre"></h3>
-              <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.pylearnai.descripcion"></p>
-            </div>
-          </a>
-        </div>
-      </section>
-
-
-      <section class="seccion seccion-contacto" id="Contact" data-seccion="contacto" data-en-pie aria-labelledby="contact-title">
+      <section class="seccion" id="Contact" data-seccion="contacto" data-en-pie aria-labelledby="contact-title">
         <div class="distribucion-contacto">
-          <div class="texto-contacto">
+          <div>
             <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo"></h2>
-            <p class="introduccion-about" data-i18n="contacto.introduccion"></p>
           </div>
           <div class="canales-contacto" data-i18n-aria-label="contacto.etiqueta">
-            <a class="canal-contacto canal-contacto--gmail" href="mailto:cabreralandayersondimer@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.gmail.accesible">
+            <a class="canal-contacto" href="mailto:cabreralandayersondimer@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.gmail.accesible">
               <span class="cabecera-canal">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M3 5h18v14H3Zm0 1 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter"></path>
@@ -316,7 +274,8 @@
       </div>
     </div>
   </footer>
+  </div>
 
-  <script type="module" src="js/main.js?v=48"></script>
+  <script type="module" src="js/main.js?v=66"></script>
 </body>
 </html>

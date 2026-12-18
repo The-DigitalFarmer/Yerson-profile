@@ -5,7 +5,7 @@ export const TEXTOS = {
       descripcion: "Yerson's portfolio: Python, APIs and tools to build new ideas.",
     },
     cabecera: {
-      inicio: "Renegado, home",
+      inicio: "Renegade, home",
       navegacionPrincipal: "Main navigation",
       menu: "Navigation menu",
       navegacionMovil: "Mobile navigation",
@@ -13,17 +13,16 @@ export const TEXTOS = {
       temaClaro: "Switch to light mode",
       temaOscuro: "Switch to dark mode",
       idiomas: { en: "EN", es: "ES" },
-      marca: "Renegado",
+      marca: "Renegade",
     },
     secciones: {
       inicio: "Home",
-      skills: "Skills",
       about: "About",
       proyectos: "Projects",
       contacto: "Contact",
     },
     pie: {
-      descripcion: "PYTHON, APIS, and AUTOMATION",
+      descripcion: "The only way to do great work is to love what you do.",
       contacto: "Contact channels",
       tituloExplorar: "EXPLORE",
       tituloConectar: "LET’S CONNECT",
@@ -33,53 +32,33 @@ export const TEXTOS = {
       github: "GitHub",
     },
     presentacion: {
-      titulo: ["Self-Taught", " Backend", "Developer."],
-      descripcion: "I design and implement logical architecture, APIs, and databases.",
-      explorarProyectos: "Explore my projects",
-      queRol: "What is my role?",
-      marca: "yersonCabrera",
-      descubrirSkills: "Discover my skills",
+      descripcion: [
+        "Hey, I’m Yerson.",
+        "I design and build backend systems, often starting with problems I run into myself.",
+        "I care about how systems are structured and how they behave in real use.",
+        "My work spans logical architecture, APIs and databases.",
+      ],
+      perfil: {
+        pronombres: "he/him",
+        rol: "Backend Engineer",
+        ubicacion: "Lima, Peru",
+        disponibilidad: "Open to projects",
+        edad: "18 years old",
+      },
     },
     skills: {
-      titulo: "Skills",
-      introduccion: "From problem to code: this is how I think, build, and keep learning.",
+      titulo: "Tools",
+      introduccion: "The tools I use every day to build APIs, backend systems and automation.",
       explorar: "Explore the portfolio",
-      verCertificados: "View certificates",
       tecnologias: "Technologies",
       stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
-      enfoques: [
-        {
-          etiqueta: "SOFTWARE DESIGN",
-          titulo: "Architecture with intent",
-          descripcion: "Before writing code, I seek to understand the problem. I separate responsibilities and keep business logic independent of the tools, in order to build applications that can evolve with clarity.",
-          etiquetas: ["clean architecture", "SOLID", "hexagonal"],
-        },
-        {
-          etiqueta: "BACKEND DEVELOPMENT",
-          titulo: "APIs and business logic",
-          descripcion: "I turn needs into services with Python and FastAPI. I take care of validation, responses and error handling so every endpoint is predictable, from request to response.",
-          etiquetas: ["python", "fastapi", "postman"],
-        },
-        {
-          etiqueta: "CONTINUOUS LEARNING",
-          titulo: "Learning by building",
-          descripcion: "I read documentation, try ideas and turn what I learn into projects. When something fails, I break the problem down and look for the cause. Curiosity is part of the stack too.",
-          etiquetas: ["self-taught", "documentation", "projects"],
-        },
-        {
-          etiqueta: "CODE QUALITY",
-          titulo: "Improve through iteration",
-          descripcion: "I prioritize clear naming, focused functions, and an organization that is easy to follow. Each iteration is an opportunity to simplify the code and build a more maintainable foundation.",
-          etiquetas: ["refactoring", "clarity", "maintainability"],
-        },
-      ],
     },
     perfil: {
       titulo: "I'm Yerson Cabrera, an 18-year-old developer on the rise from Peru.",
       introduccion: "Through my self-taught study, I have completed parts of Harvard's CS50 course and thoroughly studied books such as Data Structures and Algorithms in Python, Pro Git, Think Python, and Fluent Python to build a working knowledge of programming principles, version control, and clean code practices. When I'm not programming, you'll probably find me training MMA, learning something new, or planning my next project.",
     },
     proyectos: {
-      titulo: "Featured projects",
+      titulo: "Projects",
       verTodos: "View all",
       tarjetas: {
         harvest: {
@@ -102,29 +81,32 @@ export const TEXTOS = {
         },
       },
     },
-    certificados: {
-      etiqueta: "CERTIFICATES",
-      institucion: "Platzi · 2026",
-      "institucion-cs50": "Harvard · CS50P",
-      credenciales: {
-        "git-github": {
-          nombre: "Git and GitHub",
-          accion: "View credential for Git and GitHub",
+    educacion: {
+      titulo: "Education",
+      entradas: {
+        harvard: {
+          institucion: "Harvard University",
+          programa: "CS50P: Introduction to Programming with Python • Online",
+          fecha: "2026",
+          accion: "View Harvard CS50P certificate",
         },
         "fundamentos-ingenieria-software": {
-          nombre: "Software Engineering Fundamentals",
-          accion: "View credential for Software Engineering Fundamentals",
+          institucion: "Platzi",
+          programa: "Software Engineering Fundamentals: architecture • Online",
+          fecha: "2026",
+          accion: "View Software Engineering Fundamentals certificate",
         },
-        cs50p: {
-          nombre: "Programming with Python",
-          accion: "View credential for Programming with Python",
+        "git-github": {
+          institucion: "Platzi",
+          programa: "Git and GitHub: version control, branching and workflows • Online",
+          fecha: "2026",
+          accion: "View Git and GitHub certificate",
         },
       },
     },
     contacto: {
       etiqueta: "CONTACT",
       titulo: "Let's work together and build something great",
-      introduccion: "I'm open to backend or AI integration roles where there's a real problem to solve. If you're building something, write to me through any channel: I read everything and reply.",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Write to me", accesible: "Email Yerson via Gmail" },
         whatsapp: {
@@ -143,7 +125,7 @@ export const TEXTOS = {
       descripcion: "Portafolio de Yerson: Python, APIs y herramientas para construir nuevas ideas.",
     },
     cabecera: {
-      inicio: "Renegado, inicio",
+      inicio: "Renegade, inicio",
       navegacionPrincipal: "Navegación principal",
       menu: "Menú de navegación",
       navegacionMovil: "Navegación móvil",
@@ -151,17 +133,16 @@ export const TEXTOS = {
       temaClaro: "Cambiar a modo claro",
       temaOscuro: "Cambiar a modo oscuro",
       idiomas: { en: "EN", es: "ES" },
-      marca: "Renegado",
+      marca: "Renegade",
     },
     secciones: {
       inicio: "Inicio",
-      skills: "Habilidades",
       about: "Sobre mí",
       proyectos: "Proyectos",
       contacto: "Contacto",
     },
     pie: {
-      descripcion: "PYTHON, APIS Y AUTOMATIZACIÓN",
+      descripcion: "La única forma de hacer un gran trabajo es amar lo que haces.",
       contacto: "Canales de contacto",
       tituloExplorar: "EXPLORA",
       tituloConectar: "CONECTEMOS",
@@ -171,53 +152,33 @@ export const TEXTOS = {
       github: "GitHub",
     },
     presentacion: {
-      titulo: ["Desarrollador", " Backend", "Autodidacta."],
-      descripcion: "Diseño e implemento arquitectura lógica, APIs y bases de datos.",
-      explorarProyectos: "Explorar proyectos",
-      queRol: "Cuál es mi rol?",
-      marca: "yersonCabrera",
-      descubrirSkills: "Descubre mis habilidades",
+      descripcion: [
+        "Hey, soy Yerson.",
+        "Diseño y construyo sistemas backend, muchas veces partiendo de problemas con los que me encuentro.",
+        "Me importa cómo se estructuran los sistemas y cómo se comportan en uso real.",
+        "Mi trabajo abarca arquitectura lógica, APIs y bases de datos.",
+      ],
+      perfil: {
+        pronombres: "he/him",
+        rol: "Ingeniero Backend",
+        ubicacion: "Lima, Perú",
+        disponibilidad: "Disponible para proyectos",
+        edad: "18 años",
+      },
     },
     skills: {
-      titulo: "Habilidades",
-      introduccion: "Del problema al código: así pienso, construyo y sigo aprendiendo.",
+      titulo: "Herramientas",
+      introduccion: "Las herramientas que uso a diario para construir APIs, sistemas backend y automatización.",
       explorar: "Explorar el portafolio",
-      verCertificados: "Ver certificados",
       tecnologias: "Tecnologías",
       stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
-      enfoques: [
-        {
-          etiqueta: "DISEÑO DE SOFTWARE",
-          titulo: "Arquitectura con intención",
-          descripcion: "Antes de escribir código busco entender el problema. Separo responsabilidades y mantengo la lógica de negocio independiente de las herramientas, para construir aplicaciones que puedan evolucionar con claridad.",
-          etiquetas: ["arquitectura limpia", "SOLID", "hexagonal"],
-        },
-        {
-          etiqueta: "DESARROLLO BACKEND",
-          titulo: "APIs y lógica de negocio",
-          descripcion: "Transformo necesidades en servicios con Python y FastAPI. Cuido la validación, las respuestas y el manejo de errores para que cada endpoint sea predecible, desde la petición hasta la respuesta.",
-          etiquetas: ["python", "fastapi", "postman"],
-        },
-        {
-          etiqueta: "APRENDIZAJE CONTINUO",
-          titulo: "Aprender construyendo",
-          descripcion: "Leo documentación, pruebo ideas y convierto lo aprendido en proyectos. Cuando algo falla, divido el problema y busco entender la causa. La curiosidad también es parte del stack.",
-          etiquetas: ["autodidacta", "documentación", "proyectos"],
-        },
-        {
-          etiqueta: "CALIDAD DEL CÓDIGO",
-          titulo: "Mejorar iterando",
-          descripcion: "Priorizo nombres claros, funciones enfocadas y una organización fácil de seguir. Cada iteración es una oportunidad para simplificar el código y construir una base más mantenible.",
-          etiquetas: ["refactorización", "claridad", "mantenibilidad"],
-        },
-      ],
     },
     perfil: {
       titulo: "Soy Yerson Cabrera, desarrollador en crecimiento de 18 años de Perú.",
       introduccion: "A través de mi estudio autodidacta, he completado partes del curso CS50 de Harvard y estudié a fondo libros como Data Structures and Algorithms in Python, Pro Git, Think Python y Fluent Python para construir un conocimiento práctico de principios de programación, control de versiones y buenas prácticas de código limpio. Cuando no estoy programando, probablemente me encuentres entrenando MMA, aprendiendo algo nuevo o planeando mi siguiente proyecto.",
     },
     proyectos: {
-      titulo: "Proyectos destacados",
+      titulo: "Proyectos",
       verTodos: "Ver todos",
       tarjetas: {
         harvest: {
@@ -240,29 +201,32 @@ export const TEXTOS = {
         },
       },
     },
-    certificados: {
-      etiqueta: "CERTIFICADOS",
-      institucion: "Platzi · 2026",
-      "institucion-cs50": "Harvard · CS50P",
-      credenciales: {
-        "git-github": {
-          nombre: "Git y GitHub",
-          accion: "Ver credencial de Git y GitHub",
+    educacion: {
+      titulo: "Educación",
+      entradas: {
+        harvard: {
+          institucion: "Harvard University",
+          programa: "CS50P: Introducción a la programación con Python • En línea",
+          fecha: "2026",
+          accion: "Ver certificado de CS50P de Harvard",
         },
         "fundamentos-ingenieria-software": {
-          nombre: "Fundamentos de Ingeniería de Software",
-          accion: "Ver credencial de Fundamentos de Ingeniería de Software",
+          institucion: "Platzi",
+          programa: "Fundamentos de Ingeniería de Software: arquitectura • En línea",
+          fecha: "2026",
+          accion: "Ver certificado de Fundamentos de Ingeniería de Software",
         },
-        cs50p: {
-          nombre: "Programación con Python",
-          accion: "Ver credencial de Programación con Python",
+        "git-github": {
+          institucion: "Platzi",
+          programa: "Git y GitHub: control de versiones, ramas y flujos • En línea",
+          fecha: "2026",
+          accion: "Ver certificado de Git y GitHub",
         },
       },
     },
     contacto: {
       etiqueta: "CONTACTO",
       titulo: "Trabajemos juntos y construyamos algo grande",
-      introduccion: "Estoy abierto a roles de backend o de integración de inteligencia artificial donde haya un problema real que resolver. Si estás construyendo algo, escríbeme por cualquiera de los canales: leo todo y respondo.",
       canales: {
         gmail: { nombre: "Gmail", invitacion: "Escríbeme", accesible: "Escribir a Yerson en Gmail" },
         whatsapp: {

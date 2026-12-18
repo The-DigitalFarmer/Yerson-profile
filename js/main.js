@@ -1,6 +1,6 @@
-import { iniciarIdioma } from "./idioma.js?v=48";
-import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=48";
-import { iniciarTema } from "./tema.js?v=48";
+import { iniciarIdioma } from "./idioma.js?v=66";
+import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=60";
+import { iniciarTema } from "./tema.js?v=66";
 
 function actualizarAnio() {
   const anio = document.getElementById("anio-copyright");
