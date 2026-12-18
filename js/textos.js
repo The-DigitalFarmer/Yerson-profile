@@ -42,13 +42,13 @@ export const TEXTOS = {
         pronombres: "he/him",
         rol: "Backend Engineer",
         ubicacion: "Lima, Peru",
-        disponibilidad: "Open to projects",
+        disponibilidad: "Available",
         edad: "18 years old",
       },
     },
     skills: {
       titulo: "Tools",
-      introduccion: "The tools I use every day to build APIs, backend systems and automation.",
+      introduccion: "The tools I use every day to build APIs and backend systems with Python.",
       explorar: "Explore the portfolio",
       tecnologias: "Technologies",
       stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
@@ -63,19 +63,19 @@ export const TEXTOS = {
       tarjetas: {
         harvest: {
           nombre: "Harvest API",
-          tipo: "Order management",
+          tipo: "In development",
           descripcion: "Connects inventory, sales and deliveries to coordinate every order from purchase to delivery.",
           alt: "3D illustration of a server connected to inventory boxes, a point-of-sale terminal and a delivery van.",
         },
         flowforge: {
           nombre: "Flowforge",
-          tipo: "Automation",
-          descripcion: "Connects apps to automate repetitive tasks, like sending a notification when something changes.",
+          tipo: "In development",
+          descripcion: "Connects apps and services so data stays in sync between them.",
           alt: "3D illustration of a webhook sending a signal to a gear, connected to a bell and a check mark.",
         },
-        pylearnai: {
-          nombre: "PyLearnAI",
-          tipo: "In progress",
+        pymethod: {
+          nombre: "Pymethod",
+          tipo: "In production",
           descripcion: "Find Python functions and usage examples from the terminal, by name or by describing what you want to do.",
           alt: "A magnifying glass and a terminal connected to a module with the Python symbol. The screen shows sorted(scores, reverse=True).",
         },
@@ -87,14 +87,12 @@ export const TEXTOS = {
         harvard: {
           institucion: "Harvard University",
           programa: "CS50P: Introduction to Programming with Python • Online",
-          fecha: "2026",
-          accion: "View Harvard CS50P certificate",
+          fecha: "Learning",
         },
-        "fundamentos-ingenieria-software": {
+        "desarrollo-backend-python": {
           institucion: "Platzi",
-          programa: "Software Engineering Fundamentals: architecture • Online",
-          fecha: "2026",
-          accion: "View Software Engineering Fundamentals certificate",
+          programa: "Backend Development with Python • Online",
+          fecha: "Learning",
         },
         "git-github": {
           institucion: "Platzi",
@@ -162,13 +160,13 @@ export const TEXTOS = {
         pronombres: "he/him",
         rol: "Ingeniero Backend",
         ubicacion: "Lima, Perú",
-        disponibilidad: "Disponible para proyectos",
+        disponibilidad: "Disponible",
         edad: "18 años",
       },
     },
     skills: {
       titulo: "Herramientas",
-      introduccion: "Las herramientas que uso a diario para construir APIs, sistemas backend y automatización.",
+      introduccion: "Las herramientas que uso a diario para construir APIs y sistemas backend con Python.",
       explorar: "Explorar el portafolio",
       tecnologias: "Tecnologías",
       stack: ["Python", "FastAPI", "Docker", "Postman", "Claude Code", "Codex"],
@@ -183,19 +181,19 @@ export const TEXTOS = {
       tarjetas: {
         harvest: {
           nombre: "Harvest API",
-          tipo: "Gestión de pedidos",
+          tipo: "En desarrollo",
           descripcion: "Conecta inventario, ventas y entregas para coordinar cada pedido desde la compra hasta el reparto.",
           alt: "Ilustración 3D de un servidor conectado a cajas de inventario, un terminal de venta y una furgoneta de reparto.",
         },
         flowforge: {
           nombre: "Flowforge",
-          tipo: "Automatización",
-          descripcion: "Conecta aplicaciones para automatizar tareas repetitivas, como enviar un aviso cuando ocurre un cambio.",
+          tipo: "En desarrollo",
+          descripcion: "Conecta aplicaciones y servicios para mantener los datos sincronizados entre ellos.",
           alt: "Ilustración 3D de un webhook que envía una señal a un engranaje, conectado a una campana y a una marca de verificación.",
         },
-        pylearnai: {
-          nombre: "PyLearnAI",
-          tipo: "En desarrollo",
+        pymethod: {
+          nombre: "Pymethod",
+          tipo: "En producción",
           descripcion: "Encuentra funciones de Python y ejemplos de uso desde la terminal, por nombre o describiendo lo que quieres hacer.",
           alt: "Una lupa y una terminal conectadas a un módulo con el símbolo de Python. La pantalla muestra sorted(scores, reverse=True).",
         },
@@ -207,14 +205,12 @@ export const TEXTOS = {
         harvard: {
           institucion: "Harvard University",
           programa: "CS50P: Introducción a la programación con Python • En línea",
-          fecha: "2026",
-          accion: "Ver certificado de CS50P de Harvard",
+          fecha: "Aprendizaje",
         },
-        "fundamentos-ingenieria-software": {
+        "desarrollo-backend-python": {
           institucion: "Platzi",
-          programa: "Fundamentos de Ingeniería de Software: arquitectura • En línea",
-          fecha: "2026",
-          accion: "Ver certificado de Fundamentos de Ingeniería de Software",
+          programa: "Desarrollo Backend con Python • En línea",
+          fecha: "Aprendizaje",
         },
         "git-github": {
           institucion: "Platzi",
