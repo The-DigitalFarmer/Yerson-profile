@@ -4,6 +4,10 @@ function obtenerSecciones() {
   return [...document.querySelectorAll(`main section[${CLAVE_SECCION}][id]`)];
 }
 
+function obtenerSeccionesNavegables() {
+  return obtenerSecciones().filter((seccion) => !seccion.hasAttribute("data-solo-pie"));
+}
+
 function crearEnlace(seccion) {
   const enlace = document.createElement("a");
   enlace.setAttribute("href", `#${seccion.id}`);
@@ -12,15 +16,14 @@ function crearEnlace(seccion) {
 }
 
 export function construirNavegacion() {
-  const secciones = obtenerSecciones();
+  const secciones = obtenerSeccionesNavegables();
 
   document.querySelectorAll("[data-navegacion]").forEach((nav) => {
-    const seccionesCabecera = secciones.filter((seccion) => !seccion.hasAttribute("data-solo-pie"));
-    nav.replaceChildren(...seccionesCabecera.map(crearEnlace));
+    nav.replaceChildren(...secciones.map(crearEnlace));
   });
 }
 
-function leerSeccionVisible(altoCabecera, secciones = obtenerSecciones(), margenAncla) {
+function leerSeccionVisible(altoCabecera, secciones = obtenerSeccionesNavegables(), margenAncla) {
   const { innerHeight: altoVentana, scrollY } = window;
   const altoPagina = document.documentElement.scrollHeight;
   const seccionInicial = secciones[0]?.id ?? "";
@@ -73,7 +76,7 @@ export function iniciarNavegacion() {
   pantallaMovil.addEventListener("change", cerrarMenu, opciones);
   window.addEventListener("pagehide", cerrarMenu, opciones);
 
-  const secciones = obtenerSecciones();
+  const secciones = obtenerSeccionesNavegables();
   const margenAncla = secciones[0] ? parseFloat(getComputedStyle(secciones[0]).scrollMarginTop) : 0;
   let fotograma;
   let ultimaSeccion = secciones[0]?.id ?? "";

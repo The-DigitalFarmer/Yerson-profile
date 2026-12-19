@@ -1,5 +1,5 @@
 import { iniciarIdioma } from "./idioma.js?v=71";
-import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=62";
+import { construirNavegacion, iniciarNavegacion } from "./navegacion.js?v=63";
 import { iniciarTema } from "./tema.js?v=71";
 import { iniciarContratar } from "./contratar.js?v=2";
 import { iniciarFondos } from "./fondo.js?v=1";
