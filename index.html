@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#0a0a0a">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="">
-  <title></title>
+  <title>Yerson - Perfil</title>
   <link rel="icon" type="image/svg+xml" href="/assets/svg/oso-polar.svg?v=1" sizes="any">
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=8" sizes="32x32">
-  <link rel="stylesheet" href="css/estilos.css?v=86">
+  <link rel="stylesheet" href="css/estilos.css?v=107">
   <script>
     (function () {
       try {
@@ -25,13 +25,13 @@
     <div class="contenido-cabecera">
       <a class="marca" href="#Home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
         <img src="/assets/svg/oso-polar.svg" alt="" width="20" height="20" loading="lazy" decoding="async">
-        <span data-i18n="cabecera.marca"></span>
+        <span>Renegade</span>
       </a>
       <div class="controles-cabecera">
         <nav class="navegacion-escritorio" data-i18n-aria-label="cabecera.navegacionPrincipal" data-navegacion></nav>
         <div class="selector-idioma" role="group" data-i18n-aria-label="cabecera.idioma">
-          <button type="button" data-idioma="en" class="idioma-activo" aria-pressed="true" data-i18n="cabecera.idiomas.en"></button>
-          <button type="button" data-idioma="es" aria-pressed="false" data-i18n="cabecera.idiomas.es"></button>
+          <button type="button" data-idioma="en" class="idioma-activo" aria-pressed="true">EN</button>
+          <button type="button" data-idioma="es" aria-pressed="false">ES</button>
         </div>
         <button type="button" class="control-tema" data-control-tema aria-label="Toggle theme">
           <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true">
@@ -54,8 +54,9 @@
   </header>
 
   <main>
-    <section id="Home" class="presentacion" data-seccion="inicio" data-en-pie aria-labelledby="hero-title">
+    <section id="Home" class="presentacion" data-seccion="inicio" aria-labelledby="hero-title">
       <div class="portada-hero">
+        <canvas class="fondo-hero" data-fondo aria-hidden="true"></canvas>
         <div class="marca-agua-hero" aria-hidden="true">
           <img src="assets/svg/gilfoyle.svg" alt="" width="600" height="820" loading="lazy" decoding="async">
         </div>
@@ -66,7 +67,7 @@
           <div class="detalles-perfil">
             <div class="nombre-hero">
               <h1 id="hero-title">Yerson Cabrera</h1>
-              <span data-i18n="presentacion.perfil.pronombres"></span>
+              <span>he/him</span>
             </div>
             <p class="rol-hero" data-i18n="presentacion.perfil.rol"></p>
             <p class="ubicacion-hero">
@@ -85,11 +86,53 @@
           <p data-i18n="presentacion.descripcion.2"></p>
           <p data-i18n="presentacion.descripcion.3"></p>
         </div>
+        <div class="acciones-hero">
+          <button type="button" class="boton-contratar" popovertarget="contratar" aria-haspopup="dialog" aria-expanded="false" aria-controls="contratar">
+            <span data-i18n="presentacion.acciones.contratar"></span>
+            <svg class="icono-trazo" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </button>
+          <div class="canales-hero" role="group" data-i18n-aria-label="presentacion.acciones.canales">
+            <a class="canal-hero" href="mailto:cabreralandayersondimer@gmail.com" data-i18n-aria-label="presentacion.acciones.email">
+              <svg class="icono-trazo" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+            </a>
+            <a class="canal-hero" href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="presentacion.acciones.linkedin">
+              <svg class="icono-marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+            </a>
+            <a class="canal-hero" href="https://x.com/renegadimer" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="presentacion.acciones.x">
+              <svg class="icono-marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg>
+            </a>
+            <a class="canal-hero" href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="presentacion.acciones.github">
+              <svg class="icono-marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+            </a>
+            <a class="canal-hero canal-hero--cv" href="assets/cv-yerson-cabrera.pdf" target="_blank" rel="noopener" data-i18n-aria-label="presentacion.acciones.cvAccesible">
+              <svg class="icono-trazo" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              <span class="etiqueta-canal" data-i18n="presentacion.acciones.cv"></span>
+            </a>
+          </div>
+        </div>
+        <div popover id="contratar" class="dialogo-contratar" role="dialog" aria-labelledby="contratar-titulo">
+          <h3 id="contratar-titulo" data-i18n="presentacion.contratar.titulo"></h3>
+          <p data-i18n="presentacion.contratar.texto"></p>
+          <div class="acciones-contratar">
+            <a href="mailto:cabreralandayersondimer@gmail.com?subject=Intro%20call">
+              <span data-i18n="presentacion.contratar.llamada"></span>
+              <svg class="icono-trazo" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+            <button type="button" popovertarget="contratar" popovertargetaction="hide" data-i18n="presentacion.contratar.cerrar"></button>
+          </div>
+          <div class="email-contratar">
+            <a href="mailto:cabreralandayersondimer@gmail.com">cabreralandayersondimer@gmail.com</a>
+            <button type="button" class="copiar-email" data-copiar-email="cabreralandayersondimer@gmail.com" data-i18n-aria-label="presentacion.contratar.copiar">
+              <svg class="icono-trazo" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"></path></svg>
+            </button>
+            <span class="estado-copiado" role="status"></span>
+          </div>
+        </div>
       </div>
     </section>
 
     <div class="contenedor">
-      <section class="seccion seccion-proyectos" id="Projects" data-seccion="proyectos" data-en-pie aria-labelledby="projects-title">
+      <section class="seccion seccion-proyectos" id="Projects" data-seccion="proyectos" aria-labelledby="projects-title">
         <div class="cabecera-seccion">
           <h2 class="titulo-contenido" id="projects-title" data-i18n="proyectos.titulo"></h2>
           <a class="todos-los-proyectos" href="https://github.com/The-DigitalFarmer?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="proyectos.verTodos"></span> <span aria-hidden="true">→</span></a>
@@ -100,7 +143,7 @@
               <img src="assets/webp/pylearnai-python-terminal-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.pymethod.alt">
             </div>
             <div class="texto-proyecto">
-              <h3 id="pymethod-title"><span data-i18n="proyectos.tarjetas.pymethod.nombre"></span><span class="flecha-proyecto" aria-hidden="true">↗</span></h3>
+              <h3 id="pymethod-title">Pymethod<span class="flecha-proyecto" aria-hidden="true">↗</span></h3>
               <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.pymethod.tipo"></p>
               <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.pymethod.descripcion"></p>
             </div>
@@ -111,7 +154,7 @@
               <img src="assets/webp/harvest-api-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.harvest.alt">
             </div>
             <div class="texto-proyecto">
-              <h3 id="harvest-api-title"><span data-i18n="proyectos.tarjetas.harvest.nombre"></span></h3>
+              <h3 id="harvest-api-title">Harvest API</h3>
               <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.harvest.tipo"></p>
               <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.harvest.descripcion"></p>
             </div>
@@ -122,7 +165,7 @@
               <img src="assets/webp/flowforge-cover-v2.webp" width="1024" height="1536" alt="" loading="lazy" decoding="async" data-i18n-alt="proyectos.tarjetas.flowforge.alt">
             </div>
             <div class="texto-proyecto">
-              <h3 id="flowforge-title"><span data-i18n="proyectos.tarjetas.flowforge.nombre"></span></h3>
+              <h3 id="flowforge-title">Flowforge</h3>
               <p class="tipo-proyecto" data-i18n="proyectos.tarjetas.flowforge.tipo"></p>
               <p class="texto-cuerpo" data-i18n="proyectos.tarjetas.flowforge.descripcion"></p>
             </div>
@@ -136,22 +179,22 @@
           </header>
           <ul class="fila-stack" data-i18n-aria-label="skills.tecnologias">
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.0">
+              <img class="logo-herramienta" src="assets/stack-svg/python-3-logo-svgrepo-com.svg" alt="Python" width="40" height="40" loading="lazy" decoding="async">
             </li>
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.1">
+              <img class="logo-herramienta" src="assets/stack-svg/fastapi-wordmark.svg" alt="FastAPI" width="40" height="40" loading="lazy" decoding="async">
             </li>
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.2">
+              <img class="logo-herramienta" src="assets/stack-svg/docker-wordmark.svg" alt="Docker" width="40" height="40" loading="lazy" decoding="async">
             </li>
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.3">
+              <img class="logo-herramienta" src="assets/stack-svg/postman-wordmark.svg" alt="Postman" width="40" height="40" loading="lazy" decoding="async">
             </li>
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.4">
+              <img class="logo-herramienta" src="assets/stack-svg/claude-code-color.svg" alt="Claude Code" width="40" height="40" loading="lazy" decoding="async">
             </li>
             <li class="cuadro-stack">
-              <img class="logo-herramienta" src="assets/stack-svg/openai.svg" alt="" width="40" height="40" loading="lazy" decoding="async" data-i18n-alt="skills.stack.5">
+              <img class="logo-herramienta" src="assets/stack-svg/openai.svg" alt="Codex" width="40" height="40" loading="lazy" decoding="async">
             </li>
           </ul>
         </div>
@@ -160,13 +203,13 @@
 
     <div class="contenedor">
 
-      <section class="seccion" id="About" data-seccion="about" data-en-pie aria-labelledby="about-title">
+      <section class="seccion" id="About" data-seccion="about" aria-labelledby="about-title">
         <div>
           <h2 id="about-title" data-i18n="perfil.titulo"></h2>
           <p class="introduccion-about" data-i18n="perfil.introduccion"></p>
         </div>
 
-        <div class="bloque-educacion" id="Education" aria-labelledby="education-title">
+        <section class="bloque-educacion" id="Education" data-seccion="educacion" aria-labelledby="education-title">
           <div class="cabecera-seccion">
             <h3 class="titulo-contenido" id="education-title" data-i18n="educacion.titulo"></h3>
           </div>
@@ -176,7 +219,7 @@
                 <img src="assets/svg/harvard.svg" alt="" width="20" height="24" loading="lazy" decoding="async">
               </span>
               <div class="detalle-educacion">
-                <h3 data-i18n="educacion.entradas.harvard.institucion"></h3>
+                <h3>Harvard University</h3>
                 <p data-i18n="educacion.entradas.harvard.programa"></p>
               </div>
               <p class="fecha-educacion" data-i18n="educacion.entradas.harvard.fecha"></p>
@@ -187,7 +230,7 @@
                 <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
               </span>
               <div class="detalle-educacion">
-                <h3 data-i18n="educacion.entradas.desarrollo-backend-python.institucion"></h3>
+                <h3>Platzi</h3>
                 <p data-i18n="educacion.entradas.desarrollo-backend-python.programa"></p>
               </div>
               <p class="fecha-educacion" data-i18n="educacion.entradas.desarrollo-backend-python.fecha"></p>
@@ -198,77 +241,34 @@
                 <img src="assets/svg/platzi.svg" alt="" width="22" height="22" loading="lazy" decoding="async">
               </span>
               <div class="detalle-educacion">
-                <h3 data-i18n="educacion.entradas.git-github.institucion"></h3>
+                <h3>Platzi</h3>
                 <p data-i18n="educacion.entradas.git-github.programa"></p>
               </div>
-              <p class="fecha-educacion" data-i18n="educacion.entradas.git-github.fecha"></p>
+              <p class="fecha-educacion">2026</p>
             </a>
           </div>
-        </div>
+        </section>
       </section>
 
-      <section class="seccion" id="Contact" data-seccion="contacto" data-en-pie aria-labelledby="contact-title">
+      <section class="seccion" id="Contact" data-seccion="contacto" data-solo-pie aria-labelledby="contact-title">
         <div class="distribucion-contacto">
-          <div>
-            <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo"></h2>
-          </div>
-          <div class="canales-contacto" data-i18n-aria-label="contacto.etiqueta">
-            <a class="canal-contacto" href="mailto:cabreralandayersondimer@gmail.com" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.gmail.accesible">
-              <span class="cabecera-canal">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M3 5h18v14H3Zm0 1 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter"></path>
-                </svg>
-                <span aria-hidden="true">↗</span>
-              </span>
-              <strong data-i18n="contacto.canales.gmail.nombre"></strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.gmail.invitacion"></span>
-            </a>
-            <a class="canal-contacto" href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.whatsapp.accesible" data-enlace-whatsapp="https://wa.me/51980822924">
-              <span class="cabecera-canal">
-                <img class="logo-social" src="assets/svg/whatsapp.svg" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async">
-                <span aria-hidden="true">↗</span>
-              </span>
-              <strong data-i18n="contacto.canales.whatsapp.nombre"></strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.whatsapp.invitacion"></span>
-            </a>
-            <a class="canal-contacto" href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contacto.canales.linkedin.accesible">
-              <span class="cabecera-canal">
-                <img class="logo-social" src="assets/svg/linkedin.svg" alt="" aria-hidden="true" width="24" height="24" loading="lazy" decoding="async">
-                <span aria-hidden="true">↗</span>
-              </span>
-              <strong data-i18n="contacto.canales.linkedin.nombre"></strong>
-              <span class="invitacion-canal" data-i18n="contacto.canales.linkedin.invitacion"></span>
-            </a>
-          </div>
+          <h2 class="titulo-seccion" id="contact-title" data-i18n="contacto.titulo"></h2>
+          <p class="correo-contacto"><a href="mailto:cabreralandayersondimer@gmail.com">cabreralandayersondimer@gmail.com</a></p>
         </div>
       </section>
     </div>
   </main>
 
   <footer class="pie-de-pagina">
-    <div class="contenedor">
-      <div class="cuadricula-pie">
-        <div class="columna-pie">
-          <a href="#Home" data-i18n-aria-label="cabecera.inicio" data-cerrar-menu>
-            <h3 data-i18n="pie.descripcion"></h3>
-          </a>
-        </div>
-        <nav class="columna-pie" data-i18n-aria-label="skills.explorar" data-navegacion-pie>
-          <h3 data-i18n="pie.tituloExplorar"></h3>
-        </nav>
-        <nav class="columna-pie" data-i18n-aria-label="pie.contacto">
-          <h3 data-i18n="pie.tituloConectar"></h3>
-          <a href="mailto:cabreralandayersondimer@gmail.com"><span data-i18n="contacto.canales.gmail.nombre"></span> <span aria-hidden="true">↗</span></a>
-          <a href="https://wa.me/51980822924" target="_blank" rel="noopener noreferrer"><span data-i18n="contacto.canales.whatsapp.nombre"></span> <span aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/yerson-cabrera-88439b401/" target="_blank" rel="noopener noreferrer"><span data-i18n="contacto.canales.linkedin.nombre"></span> <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/The-DigitalFarmer" target="_blank" rel="noopener noreferrer"><span data-i18n="pie.github"></span> <span aria-hidden="true">↗</span></a>
-        </nav>
-      </div>
+    <div class="arte-pie" aria-hidden="true">
+      <canvas data-fondo></canvas>
+    </div>
 
+    <div class="contenedor">
       <div class="pie-inferior">
         <span class="creditos-pie">
-          <span><span data-i18n="pie.derechos"></span> <span id="anio-copyright"></span></span>
-          <span data-i18n="pie.creditos"></span>
+          <span><span>©</span> <span id="anio-copyright"></span></span>
+          <span>Renegade Programmer</span>
         </span>
         <a class="enlace-inicio-pie" href="#Home" data-i18n="pie.volverArriba"></a>
       </div>
@@ -276,6 +276,6 @@
   </footer>
   </div>
 
-  <script type="module" src="js/main.js?v=66"></script>
+  <script type="module" src="js/main.js?v=73"></script>
 </body>
 </html>

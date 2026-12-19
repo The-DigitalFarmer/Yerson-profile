@@ -1,4 +1,4 @@
-import { TEXTOS } from "./textos.js?v=66";
+import { TEXTOS } from "./textos.js?v=71";
 
 const IDIOMAS = ["en", "es"];
 const IDIOMA_PREDETERMINADO = "en";
@@ -27,7 +27,6 @@ function aplicarIdioma(codigo) {
   const textos = TEXTOS[idioma];
 
   document.documentElement.lang = idioma;
-  document.title = textos.sitio.titulo;
 
   const descripcion = document.querySelector('meta[name="description"]');
   if (descripcion) descripcion.setAttribute("content", textos.sitio.descripcion);

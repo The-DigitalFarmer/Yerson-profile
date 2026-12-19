@@ -15,14 +15,8 @@ export function construirNavegacion() {
   const secciones = obtenerSecciones();
 
   document.querySelectorAll("[data-navegacion]").forEach((nav) => {
-    nav.replaceChildren(...secciones.map(crearEnlace));
-  });
-
-  document.querySelectorAll("[data-navegacion-pie]").forEach((nav) => {
-    const enlaces = secciones
-      .filter((seccion) => seccion.hasAttribute("data-en-pie"))
-      .map(crearEnlace);
-    nav.append(...enlaces);
+    const seccionesCabecera = secciones.filter((seccion) => !seccion.hasAttribute("data-solo-pie"));
+    nav.replaceChildren(...seccionesCabecera.map(crearEnlace));
   });
 }
 
